@@ -1,0 +1,1070 @@
+<!-- Chat Landing Desktop -->
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat Landing - Desktop</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#3b82f6", // Bright blue accent seen in screenshots
+              "background-light": "#f3f4f6",
+              "background-dark": "#0a0a0a", // Deep dark background
+              "grid-line-light": "#e5e7eb",
+              "grid-line-dark": "#1f1f1f",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+              mono: ["Fira Code", "monospace"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+            },
+            backgroundImage: {
+               'grid-pattern-light': "linear-gradient(to right, #e5e7eb 1px, transparent 1px), linear-gradient(to bottom, #e5e7eb 1px, transparent 1px)",
+               'grid-pattern-dark': "linear-gradient(to right, #1f1f1f 1px, transparent 1px), linear-gradient(to bottom, #1f1f1f 1px, transparent 1px)",
+            }
+          },
+        },
+      };
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Fira+Code:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .grid-bg {
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 min-h-screen flex flex-col font-display transition-colors duration-300">
+<div class="fixed inset-0 z-0 pointer-events-none grid-bg bg-grid-pattern-light dark:bg-grid-pattern-dark opacity-[0.4]"></div>
+<nav class="relative z-10 w-full max-w-5xl mx-auto px-6 py-8 flex justify-between items-center">
+<div class="flex items-center space-x-8 text-sm font-medium">
+<a class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors" href="#">Home</a>
+<a class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors" href="#">Blog</a>
+<a class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors" href="#">Proj</a>
+<a class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors" href="#">Board</a>
+<a class="text-primary font-semibold" href="#">Chat</a>
+</div>
+<div>
+<a class="text-primary hover:text-blue-400 font-medium text-sm flex items-center gap-1 group" href="#">
+<span class="material-icons text-base group-hover:translate-x-1 transition-transform">login</span>
+                Login
+            </a>
+</div>
+</nav>
+<main class="relative z-10 flex-grow flex flex-col items-center justify-center px-6 text-center -mt-16">
+<div class="relative mb-8">
+<div class="w-24 h-24 rounded-full overflow-hidden border-2 border-gray-200 dark:border-gray-700 shadow-lg mx-auto relative z-10">
+<img alt="Profile portrait of developer" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1ABh-YdRHVxtDK06zWQ7rPb4xIgv-kubXVx_8yHYBcwYvoYqa_7doqfJYdjs1W4MVlia5Lx3mDMT_kRyv4w_OZpZ9zHx8xboOPcKXDRc7lT85JhLL1QHnqu3RQmt1xipxMjdxjbCtSpLkTlFeuCRCzQ2OBt2LAiX69CHDYQkRIpa9abHzfL7X0iL8nrluGQoHbCTBQNGbzjtEM0UO8C1HK9Zb8VxkMUbqT8vl9rI6JzxTwRO5YpwjpSMLhO2ipJYFD3M345i2pGp2"/>
+</div>
+<div class="absolute -top-4 -right-24 md:-right-32 bg-primary text-white text-xs py-1.5 px-3 rounded-full rounded-bl-none shadow-md transform rotate-2 animate-bounce hidden sm:block">
+                Ready to talk!
+            </div>
+</div>
+<h1 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight">
+            Chat with my <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-indigo-500">Digital Twin</span>
+</h1>
+<p class="text-gray-600 dark:text-gray-400 max-w-lg text-base md:text-lg mb-10 leading-relaxed">
+            I've trained an AI model on my blog posts, projects, and personal notes. Ask it anything about my work, my photography, or my background!
+        </p>
+<a class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-blue-600 text-white font-medium text-lg px-8 py-3.5 rounded-full shadow-lg shadow-blue-500/20 transition-all hover:-translate-y-1 hover:shadow-blue-500/30" href="#">
+<span class="material-icons">chat_bubble_outline</span>
+            Start Chatting
+        </a>
+<div class="mt-16 flex flex-wrap justify-center gap-6 opacity-60 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-500">
+<div class="flex items-center gap-2 text-xs font-mono text-gray-500 dark:text-gray-400 border border-gray-300 dark:border-gray-800 px-3 py-1.5 rounded-full bg-white/50 dark:bg-black/20 backdrop-blur-sm">
+<span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                System Online
+            </div>
+<div class="flex items-center gap-2 text-xs font-mono text-gray-500 dark:text-gray-400 border border-gray-300 dark:border-gray-800 px-3 py-1.5 rounded-full bg-white/50 dark:bg-black/20 backdrop-blur-sm">
+<span class="material-icons text-sm">psychology</span>
+                Powered by LLM
+            </div>
+</div>
+</main>
+<footer class="relative z-10 w-full max-w-5xl mx-auto px-6 py-6 border-t border-gray-200 dark:border-gray-800 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500 dark:text-gray-500">
+<p>© 2024 Haorui Li. All rights reserved.</p>
+<div class="flex gap-4">
+<a class="hover:text-primary transition-colors" href="#"><i class="material-icons text-lg">code</i></a> 
+<a class="hover:text-primary transition-colors" href="#"><i class="material-icons text-lg">work</i></a> 
+<a class="hover:text-primary transition-colors" href="#"><i class="material-icons text-lg">email</i></a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple check to default to dark mode if user prefers or just to match the vibe
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        } else {
+            // Uncomment to force dark mode for presentation purposes if desired
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+
+</body></html>
+
+<!-- Home Mobile -->
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio - Haorui Li</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Fira+Code:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#3b82f6", // Blue color seen in screenshots
+              "background-light": "#f3f4f6", // Light gray
+              "background-dark": "#0a0a0a", // Very dark almost black
+              "card-dark": "#111111", // Slightly lighter dark for cards if needed
+              "text-secondary": "#9ca3af", // Gray text
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              mono: ["Fira Code", "monospace"],
+            },
+            backgroundImage: {
+                'grid-pattern': "linear-gradient(to right, #202020 1px, transparent 1px), linear-gradient(to bottom, #202020 1px, transparent 1px)",
+                'grid-pattern-light': "linear-gradient(to right, #e5e7eb 1px, transparent 1px), linear-gradient(to bottom, #e5e7eb 1px, transparent 1px)",
+            },
+            backgroundSize: {
+                'grid-size': '40px 40px',
+            }
+          },
+        },
+      };
+    </script>
+<style>.bg-grid {
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 font-sans transition-colors duration-300 min-h-screen relative overflow-x-hidden">
+<div class="fixed inset-0 pointer-events-none z-0 bg-grid-pattern-light dark:bg-grid-pattern opacity-40 dark:opacity-30 bg-grid-size"></div>
+<div class="fixed inset-0 pointer-events-none z-0 bg-gradient-to-b from-transparent via-transparent to-background-light dark:to-background-dark opacity-90"></div>
+<header class="fixed top-0 w-full z-50 backdrop-blur-md bg-background-light/80 dark:bg-background-dark/80 border-b border-gray-200 dark:border-white/10">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<nav class="flex space-x-6 text-sm font-medium">
+<a class="text-primary hover:text-blue-600 transition-colors" href="#">Home</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Blog</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Proj</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Board</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Chat</a>
+</nav>
+<a class="flex items-center text-sm font-medium text-primary hover:text-blue-600 transition-colors group" href="#">
+<span class="material-icons text-sm mr-1 group-hover:translate-x-1 transition-transform">login</span>
+                    Login
+                </a>
+</div>
+</div>
+</header>
+<main class="relative z-10 pt-24 pb-12 max-w-4xl mx-auto px-6 sm:px-8 lg:px-10">
+<div class="flex flex-col md:flex-row md:items-start md:space-x-8 mb-12 animate-fade-in-up">
+<div class="flex-shrink-0 mb-6 md:mb-0 relative">
+<div class="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border-2 border-gray-200 dark:border-gray-700 shadow-lg relative group">
+<img alt="Profile Avatar of Haorui" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkIsxk-qFsVrMgsZ8WSqhhfJ2QO5yloZCe7yAAqcAuurxdtYTI-w5GRcl7T7m2I0id6JL-tUvBCGAeh_VcqrZLp1bZWhYp_RENCtIuQIjAJh0Dr84pujs2wh5cwpHFZBE_bGcLjmi0uz5oV4nyOhZ8n7n5A-JeAP-Mz-n94Wa67V-MY2tfN1aJqBqb-IO70ojNfI61U9xwLGv_xL07CcorVZ7Qnusdw-7FuSAD8S7oto93m2_A6VRWeuYXUXDiZ2P_YElIjwvyh9da"/>
+</div>
+<div class="absolute -right-20 -top-4 md:left-28 md:top-4 md:right-auto bg-primary text-white text-xs px-3 py-1.5 rounded-lg shadow-lg whitespace-nowrap animate-bounce hidden md:block">
+                    Chat with my Digital Twin
+                    <div class="absolute top-1/2 -left-1 transform -translate-y-1/2 w-2 h-2 bg-primary rotate-45"></div>
+</div>
+<div class="md:hidden mt-4 inline-block bg-primary text-white text-xs px-3 py-1.5 rounded-lg shadow-lg whitespace-nowrap">
+                    Chat with my Digital Twin
+                </div>
+</div>
+<div class="flex-1">
+<h1 class="text-3xl md:text-5xl font-bold tracking-tight mb-4 text-gray-900 dark:text-white flex flex-wrap items-baseline gap-2">
+<span class="font-mono text-white bg-clip-text text-transparent bg-gradient-to-r from-gray-900 to-gray-600 dark:from-white dark:to-gray-400">&lt;Developer /&gt;,</span>
+<span class="relative inline-block border-2 border-dashed border-gray-300 dark:border-gray-600 px-2 py-1 rounded">
+                        Photographer
+<span class="absolute -top-1 -left-1 w-2 h-2 bg-primary"></span>
+<span class="absolute -top-1 -right-1 w-2 h-2 bg-primary"></span>
+<span class="absolute -bottom-1 -left-1 w-2 h-2 bg-primary"></span>
+<span class="absolute -bottom-1 -right-1 w-2 h-2 bg-primary"></span>
+</span>
+</h1>
+<div class="flex flex-wrap gap-2 mb-6 text-primary font-medium text-lg md:text-xl">
+<span>#CloudComputing</span>
+<span>#ArtificialIntelligence</span>
+<div class="w-full md:w-auto"></div> 
+<span>#Musician</span>
+<span>#Photographer</span>
+<span>#Gemini</span>
+<span>#ENTJ</span>
+</div>
+<div class="prose dark:prose-invert max-w-none text-gray-600 dark:text-gray-400 text-sm md:text-base leading-relaxed mb-8">
+<p class="mb-4 font-medium text-gray-900 dark:text-gray-200">Ni hao! This is Harry!</p>
+<p class="mb-4">
+                        I am a Software Engineer at NVIDIA, working on the TensorRT Cloud team. I hold a Master's degree in Software Engineering from Carnegie Mellon University, as well as a Bachelor's degree in Computer Science and Data Science with a concentration in Artificial Intelligence. My interests are in cloud infra and full stack development.
+                    </p>
+</div>
+<div class="flex items-center gap-6">
+<a class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors transform hover:scale-110 duration-200" href="#">
+<span class="material-icons" style="font-size: 28px;">account_box</span>
+</a>
+<a class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors transform hover:scale-110 duration-200" href="#">
+<svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+</a>
+<a class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors transform hover:scale-110 duration-200" href="#">
+<span class="material-icons" style="font-size: 28px;">email</span>
+</a>
+<a class="text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors transform hover:scale-110 duration-200" href="#">
+<svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.42-1.305.763-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>
+</a>
+</div>
+</div>
+</div>
+<div class="h-px bg-gray-200 dark:bg-gray-800 w-full mb-12"></div>
+<section class="animate-fade-in-up" style="animation-delay: 0.1s;">
+<div class="mb-6">
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">Project</h2>
+<p class="text-gray-600 dark:text-gray-400 text-sm">
+                    Hey! Come and check out my awesome projects here. If you are interested in any of them, feel free to contact me!
+                </p>
+</div>
+<div class="flex flex-wrap gap-x-4 gap-y-2 text-xs text-gray-500 dark:text-gray-500 mb-8 font-mono">
+<span class="flex items-center gap-1"><span class="material-icons text-sm">inventory_2</span> Production</span>
+<span class="flex items-center gap-1"><span class="material-icons text-sm">group</span> Collaboration</span>
+<span class="flex items-center gap-1"><span class="material-icons text-sm">person</span> Leader</span>
+<span class="flex items-center gap-1"><span class="material-icons text-sm">person_outline</span> Solo</span>
+<span class="flex items-center gap-1"><span class="material-icons text-sm">home</span> Just for Fun</span>
+<span class="flex items-center gap-1"><span class="material-icons text-sm">science</span> Research</span>
+</div>
+<div class="group relative bg-white dark:bg-card-dark border border-gray-200 dark:border-white/10 rounded-xl p-6 hover:border-primary/50 dark:hover:border-primary/50 transition-colors">
+<div class="flex items-start gap-4">
+<div class="flex-shrink-0 w-12 h-12 bg-gray-100 dark:bg-gray-800 rounded-full flex items-center justify-center">
+<svg class="w-6 h-6 dark:text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.3-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.21-1.98 1.07-3.12-1.05.05-2.31.72-3.06 1.64-.68.82-1.27 2.18-1.11 3.37 1.19.09 2.4-.6 3.1-1.89z"></path></svg>
+</div>
+<div>
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-1 group-hover:text-primary transition-colors">Apple Internal FEA SIM Platform</h3>
+<div class="flex gap-2 text-gray-500 mb-2">
+<span class="material-icons text-sm" title="Production">inventory_2</span>
+<span class="material-icons text-sm" title="Solo">person_outline</span>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4">
+                            This is the internship project I started from scratch solely during Summer 2024. The project was to develop a data platform for FEA simulations. The scope of the project includes building a web application with 6 microservices running on Kubernetes.
+                        </p>
+<div class="flex gap-2">
+<span class="text-xs bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 px-2 py-1 rounded">Kubernetes</span>
+<span class="text-xs bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 px-2 py-1 rounded">Microservices</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-16 animate-fade-in-up" style="animation-delay: 0.2s;">
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-2">Message Board</h2>
+<p class="text-gray-600 dark:text-gray-400 text-sm mb-6">
+                Welcome to my message board! Feel free to leave any message here. Your message will be displayed on this page to everyone.
+            </p>
+<div class="bg-white dark:bg-transparent border border-gray-300 dark:border-white/10 rounded-xl p-6 mb-8 flex items-center gap-4">
+<span class="material-icons text-gray-400 text-4xl">person_outline</span>
+<span class="text-gray-500 dark:text-gray-500 text-sm">Please login to leave a message.</span>
+</div>
+<div class="space-y-8 pl-2 relative">
+<div class="absolute left-[26px] top-4 bottom-4 w-px bg-gray-200 dark:bg-gray-800"></div>
+<div class="relative flex gap-4">
+<div class="flex-shrink-0 z-10">
+<img alt="User Avatar" class="w-12 h-12 rounded-full border-2 border-background-light dark:border-background-dark" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6mugJF6GIMohHteZg-sSISVsycMFZD1DF83QEb4Nkjp28qnyiA6F3bBPRIKkz3FVCO0cNihc2C86xAUXfd3OiriQWrJw7ES_f6IMjelB6hj49f5O0Q-pDsB1LFF2azoUVQcLlnN7XiOIsl6Nimm4qSIQTn_GyazOYeIq_-oedPz4ktEdbo8ZlkW-6pPOXX9KVWLoQ845Q21Edxw45xJAULWjV-jUxosD7TXjclG3XGRZvsY8rws3Sd-l3ieT9skFR6uDxkBmHnfp_"/>
+</div>
+<div>
+<div class="flex items-baseline gap-2 mb-1">
+<span class="font-semibold text-gray-900 dark:text-gray-200">zaimengli</span>
+<span class="text-xs text-gray-500">2 months ago</span>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-sm">
+                            The chat part is awesome, I have think about similar idea but this one surpasses my expectations.
+                        </p>
+</div>
+</div>
+<div class="relative flex gap-4">
+<div class="w-12 flex-shrink-0 flex justify-center z-10">
+</div>
+<div>
+<div class="flex items-baseline gap-2 mb-1">
+<span class="font-semibold text-gray-900 dark:text-gray-200">bro big</span>
+<span class="text-xs text-gray-500">7 months ago</span>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-sm">
+                            I like Harry
+                        </p>
+</div>
+</div>
+<div class="relative flex gap-4">
+<div class="w-12 flex-shrink-0 flex justify-center z-10">
+</div>
+<div>
+<div class="flex items-baseline gap-2 mb-1">
+<span class="font-semibold text-gray-900 dark:text-gray-200">项凌峰</span>
+<span class="text-xs text-gray-500">7 months ago</span>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-sm">
+                            Fantastic, especially the * chat
+                        </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div class="fixed bottom-6 left-0 right-0 z-50 flex justify-center items-center pointer-events-none">
+<div class="bg-gray-900/90 dark:bg-black/80 backdrop-blur-xl border border-white/10 rounded-full px-4 py-2 flex items-center gap-4 shadow-2xl pointer-events-auto">
+<button class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-white/10 text-gray-400 hover:text-white transition-colors">
+<span class="material-icons text-sm rotate-180">arrow_forward_ios</span>
+</button>
+<div class="h-4 w-px bg-white/10"></div>
+<button class="text-white hover:text-primary transition-colors">
+<span class="material-icons text-xl">book</span>
+</button>
+<span class="text-white font-medium text-sm px-2">haorui.li</span>
+<button class="text-white hover:text-primary transition-colors">
+<span class="material-icons text-xl">refresh</span>
+</button>
+<div class="h-4 w-px bg-white/10"></div>
+<button class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-white/10 text-gray-400 hover:text-white transition-colors">
+<span class="material-icons text-xl">more_horiz</span>
+</button>
+</div>
+</div>
+<script>
+        // Check for dark mode preference
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        } else {
+            // Default to dark mode as per screenshot aesthetic if no preference, 
+            // but the code supports toggling. For this specific design, 
+            // let's force dark mode initially to match the screenshot vibe unless the user system is explicitly light.
+             document.documentElement.classList.add('dark');
+        }
+    </script>
+
+</body></html>
+
+<!-- Blog Mobile -->
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Haorui Li - Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#3b82f6", // Blue similar to the links
+                        "background-light": "#f8fafc",
+                        "background-dark": "#0a0a0a", // Deep dark background
+                        "surface-dark": "#121212",
+                        "grid-line-dark": "#1e1e1e",
+                        "grid-line-light": "#e2e8f0",
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                    backgroundImage: {
+                        'grid-pattern-dark': "linear-gradient(to right, #1e1e1e 1px, transparent 1px), linear-gradient(to bottom, #1e1e1e 1px, transparent 1px)",
+                        'grid-pattern-light': "linear-gradient(to right, #e2e8f0 1px, transparent 1px), linear-gradient(to bottom, #e2e8f0 1px, transparent 1px)",
+                    }
+                },
+            },
+        };
+    </script>
+<style>.bg-grid {
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 font-sans antialiased min-h-screen transition-colors duration-300 relative selection:bg-primary selection:text-white">
+<div class="fixed inset-0 pointer-events-none z-0 bg-grid-pattern-light dark:bg-grid-pattern-dark bg-grid opacity-[0.4]"></div>
+<button class="fixed bottom-4 right-4 z-50 p-3 rounded-full bg-white dark:bg-gray-800 shadow-lg border border-gray-200 dark:border-gray-700 text-gray-800 dark:text-white" onclick="document.documentElement.classList.toggle('dark')">
+<span class="material-icons-outlined">dark_mode</span>
+</button>
+<header class="relative z-10 w-full px-6 py-6 flex justify-between items-center max-w-4xl mx-auto">
+<nav class="hidden md:flex gap-6 text-sm font-medium">
+<a class="text-primary font-bold" href="#">Home</a>
+<a class="hover:text-primary transition-colors" href="#blog">Blog</a>
+<a class="hover:text-primary transition-colors" href="#projects">Proj</a>
+<a class="hover:text-primary transition-colors" href="#board">Board</a>
+<a class="hover:text-primary transition-colors" href="#">Chat</a>
+</nav>
+<button class="md:hidden p-2">
+<span class="material-icons-outlined">menu</span>
+</button>
+<a class="text-primary font-medium flex items-center gap-1 hover:underline" href="#">
+<span class="material-icons-outlined text-sm">login</span> Login
+        </a>
+</header>
+<main class="relative z-10 max-w-2xl mx-auto px-6 py-8 flex flex-col gap-16">
+<section class="flex flex-col gap-6">
+<div class="flex items-start gap-4">
+<div class="relative group">
+<img alt="Profile Picture" class="w-24 h-24 rounded-full object-cover border-2 border-gray-200 dark:border-gray-700 shadow-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmscH8LZMFPO9Buw3-jfg13O4WxG_3_WgjrwICPHCdeNzgrp6v3E-qxTm_ktGVdo9h0s8U7VfTFZCjHSPRhDLEeWaj4t-gBsO-_y2QDNBSaWeHRFG7bcyJP6N0vtMSb5mDAvoD0ZEDv8WgjVd3g8nfMieW7N_YpTWt_04RCfzLSP9VTXe-wgU26CIP8iOxUTFxU4Lf-5J0qRWxy1FrAbNRiGSGVN53QRdO7fUv-zEl5GspBREFcIYcQUvfnlfUzTp3d4iDn89OVP-s"/>
+<div class="absolute left-full top-4 ml-4 bg-primary text-white text-xs px-3 py-2 rounded-lg whitespace-nowrap shadow-lg animate-bounce hidden sm:block">
+                        Chat with my Digital Twin
+                        <div class="absolute left-0 top-1/2 -translate-x-1 -translate-y-1/2 w-2 h-2 bg-primary rotate-45"></div>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<h1 class="text-3xl sm:text-4xl font-mono font-bold leading-tight">
+                    &lt;Developer /&gt;, <span class="border border-dashed border-gray-400 dark:border-gray-500 px-1 py-0.5 rounded inline-block">Photographer</span>
+</h1>
+<div class="flex flex-wrap gap-x-3 gap-y-1 text-primary font-medium text-lg">
+<span>#CloudComputing</span>
+<span>#ArtificialIntelligence</span>
+<span>#Musician</span>
+<span>#Photographer</span>
+<span>#Gemini</span>
+<span>#ENTJ</span>
+</div>
+<div class="space-y-4 text-gray-600 dark:text-gray-400 leading-relaxed text-sm sm:text-base">
+<p>Ni hao! This is Harry!</p>
+<p>I am a Software Engineer at NVIDIA, working on the TensorRT Cloud team. I hold a Master's degree in Software Engineering from Carnegie Mellon University, as well as a Bachelor's degree in Computer Science and Data Science with a concentration in Artificial Intelligence. My interests are in cloud infra and full stack development.</p>
+</div>
+<div class="flex gap-4 pt-2">
+<a class="text-gray-500 hover:text-primary transition-colors" href="#"><span class="material-icons-outlined">person</span></a>
+<a class="text-gray-500 hover:text-primary transition-colors" href="#"><span class="material-icons-outlined">work</span></a> 
+<a class="text-gray-500 hover:text-primary transition-colors" href="#"><span class="material-icons-outlined">email</span></a>
+<a class="text-gray-500 hover:text-primary transition-colors" href="#"><span class="material-icons-outlined">code</span></a> 
+</div>
+</div>
+</section>
+<section class="space-y-6 pt-10 border-t border-gray-200 dark:border-gray-800" id="projects">
+<div class="space-y-2">
+<h2 class="text-2xl font-bold">Project</h2>
+<p class="text-sm text-gray-500 dark:text-gray-400">Hey! Come and check out my awesome projects here. If you are interested in any of them, feel free to contact me!</p>
+</div>
+<div class="bg-gray-100 dark:bg-[#161616] p-4 rounded-lg text-xs text-gray-500 dark:text-gray-400 flex flex-wrap gap-x-4 gap-y-2 border border-gray-200 dark:border-gray-800">
+<span class="font-medium text-gray-700 dark:text-gray-300">Legend:</span>
+<span class="flex items-center gap-1"><span class="material-icons-outlined text-[14px]">inventory_2</span> Production</span>
+<span class="flex items-center gap-1"><span class="material-icons-outlined text-[14px]">group</span> Collaboration</span>
+<span class="flex items-center gap-1"><span class="material-icons-outlined text-[14px]">person</span> Leader</span>
+<span class="flex items-center gap-1"><span class="material-icons-outlined text-[14px]">person_outline</span> Solo</span>
+<span class="flex items-center gap-1"><span class="material-icons-outlined text-[14px]">home</span> Just for Fun</span>
+<span class="flex items-center gap-1"><span class="material-icons-outlined text-[14px]">science</span> Research</span>
+<span class="flex items-center gap-1"><span class="material-icons-outlined text-[14px]">school</span> Course</span>
+<span class="flex items-center gap-1"><span class="material-icons-outlined text-[14px]">circle</span> In Progress</span>
+</div>
+<div class="group relative bg-white dark:bg-[#111] border border-gray-200 dark:border-gray-800 rounded-xl p-6 transition-all hover:border-primary/50 hover:shadow-lg dark:hover:shadow-primary/5">
+<div class="flex items-start gap-4">
+<div class="bg-gray-100 dark:bg-gray-800 p-3 rounded-xl shrink-0">
+<svg class="w-8 h-8 fill-current text-gray-800 dark:text-white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.3-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.21-1.98 1.07-3.11-1.04.05-2.29.69-3.02 1.55-.65.75-1.21 1.95-1.06 3.04 1.15.09 2.33-.64 3.01-1.48z"></path></svg>
+</div>
+<div class="space-y-2">
+<h3 class="text-xl font-semibold text-gray-900 dark:text-gray-100">Apple Internal FEA SIM Platform</h3>
+<div class="flex gap-2 text-gray-500 dark:text-gray-400">
+<span class="material-icons-outlined text-sm" title="Production">inventory_2</span>
+<span class="material-icons-outlined text-sm" title="Solo">person_outline</span>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                            This is the internship project I started from scratch solely during Summer 2024. The project was to develop a data platform for FEA simulations. The scope of the project includes building a web application with 6 microservices running on Kubernetes, which connects to OIDC, S3, Postgres, SLURM HPC.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<section class="space-y-6 pt-10 border-t border-gray-200 dark:border-gray-800" id="board">
+<div class="space-y-2">
+<h2 class="text-2xl font-bold">Message Board</h2>
+<p class="text-sm text-gray-500 dark:text-gray-400">Welcome to my message board! Feel free to leave any message here. Your message will be displayed on this page to everyone.</p>
+</div>
+<div class="bg-gray-50 dark:bg-[#111] border border-gray-200 dark:border-gray-700 rounded-xl p-6 flex flex-col items-center justify-center text-center gap-4 h-40">
+<div class="flex items-center gap-3 text-gray-400 dark:text-gray-500">
+<span class="material-icons-outlined text-3xl">person</span>
+<span class="text-sm">Please login to leave a message.</span>
+</div>
+</div>
+<div class="space-y-8 pl-4 relative">
+<div class="absolute left-8 top-4 bottom-4 w-px bg-gray-200 dark:bg-gray-800"></div>
+<div class="relative flex gap-4 items-start group">
+<img alt="User Avatar" class="relative z-10 w-10 h-10 rounded-full border-2 border-background-light dark:border-background-dark bg-gray-700 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMSLgyvuU8eKydlVhbWJ_pIrLW21-VSpjRH41KRdQ35eAd-Nk_qVKTwBfu2P4Sww4W8ZX3BhR-7AXKCLvm554BmmNxnjZIwUgz6vhhH_vVC7AV-sMRoGH1-7ty43bO8P-3XHMMrleclsqIEC2oG0rWGQfIM5_i7gBD-uc0oAYztKBBqZTlMEHhcVlVgz44tEd3qHETTh0T9OYacJeGwuOFA5rBQrtJhYnViMo4I5FEJcXDfpziYHkVK1BgF2y7XW7O8J2CvzSh4xDA"/>
+<div class="space-y-1 pt-1">
+<div class="flex items-baseline gap-2">
+<span class="font-medium text-sm text-gray-900 dark:text-gray-200">zaimengli</span>
+<span class="text-xs text-gray-500">2 months ago</span>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-400">The chat part is awesome, I have think about similar idea but this one surpasses my expectations.</p>
+</div>
+</div>
+<div class="relative flex gap-4 items-start group">
+<div class="relative z-10 w-10 h-10 rounded-full border-2 border-background-light dark:border-background-dark bg-gray-200 dark:bg-gray-800 flex items-center justify-center text-xs font-bold text-gray-500">BB</div>
+<div class="space-y-1 pt-1">
+<div class="flex items-baseline gap-2">
+<span class="font-medium text-sm text-gray-900 dark:text-gray-200">bro big</span>
+<span class="text-xs text-gray-500">7 months ago</span>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-400">I like Harry</p>
+</div>
+</div>
+<div class="relative flex gap-4 items-start group">
+<div class="relative z-10 w-10 h-10 rounded-full border-2 border-background-light dark:border-background-dark bg-gray-200 dark:bg-gray-800 flex items-center justify-center text-xs font-bold text-gray-500">LI</div>
+<div class="space-y-1 pt-1">
+<div class="flex items-baseline gap-2">
+<span class="font-medium text-sm text-gray-900 dark:text-gray-200">项凌峰</span>
+<span class="text-xs text-gray-500">7 months ago</span>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-400">Fantastic, especially the * chat</p>
+</div>
+</div>
+</div>
+</section>
+<div class="h-24"></div>
+</main>
+<script>
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+
+</body></html>
+
+<!-- Projects Mobile -->
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Projects - Haorui Li</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#3b82f6", // Vibrant blue from the design
+                        "background-light": "#f8fafc",
+                        "background-dark": "#0a0a0a", // Very dark background
+                        "surface-dark": "#121212",
+                        "border-dark": "#27272a",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }.bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        }
+        .light .bg-grid {
+             background-image: linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen bg-grid transition-colors duration-200">
+<nav class="w-full max-w-3xl mx-auto px-6 py-6 flex items-center justify-between">
+<div class="flex items-center gap-6 text-sm font-medium">
+<a class="text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors" href="#">Home</a>
+<a class="text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors" href="#">Blog</a>
+<a class="text-primary font-bold dark:text-blue-400" href="#">Proj</a>
+<a class="text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors" href="#">Board</a>
+<a class="text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors" href="#">Chat</a>
+</div>
+<a class="text-primary dark:text-blue-400 flex items-center gap-1 text-sm font-medium hover:opacity-80 transition-opacity" href="#">
+<span class="material-icons text-sm">login</span> Login
+        </a>
+</nav>
+<main class="w-full max-w-3xl mx-auto px-6 pb-20">
+<div class="mt-4 mb-8">
+<div class="w-16 h-16 rounded-full overflow-hidden border-2 border-slate-200 dark:border-slate-700 shadow-sm">
+<img alt="Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwTGZhZ9jc9f0IiD7FftkFcd6u1U2bWYsVCPxFM5cfDHzGFJ0A8-sbQ5Iq8TiDoSJg1O-1qpVTxfRp7gcEs4377-CnPvQwKKXXdoNN3K7wNjBuQ3x0bjApR2hAXzDvvfaN5Pu639wSALWiFb347YkrOuoJQiWRZcmEBjDLFDOJDjDOjmcTtW6lypyPrn_4Hs5PEhXXSGqGPyeiexXtDbj4tCk0JrOAhdriH2yxjvRjG2CcuuNnkMq4K0nPUeALMcIipl8Dm4Sc4ygX"/>
+</div>
+</div>
+<header class="mb-10">
+<h1 class="text-3xl font-bold mb-4 tracking-tight">Project</h1>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed text-sm">
+                Hey! Come and check out my awsome projects here. If you are interested in any of them, feel free to contact me!
+            </p>
+</header>
+<div class="mb-12 text-xs text-slate-500 dark:text-slate-500 space-y-2 font-mono">
+<div class="flex flex-wrap gap-x-4 gap-y-2 items-center">
+<span>Legend:</span>
+<div class="flex items-center gap-1"><i class="fas fa-cube text-xs"></i> Production</div>
+<div class="flex items-center gap-1"><i class="fas fa-users text-xs"></i> Collaboration</div>
+<div class="flex items-center gap-1"><i class="fas fa-user-tie text-xs"></i> Leader</div>
+</div>
+<div class="flex flex-wrap gap-x-4 gap-y-2 items-center pl-[3.25rem] sm:pl-0">
+<div class="flex items-center gap-1"><i class="fas fa-user text-xs"></i> Solo</div>
+<div class="flex items-center gap-1"><i class="fas fa-home text-xs"></i> Just for Fun</div>
+<div class="flex items-center gap-1"><i class="fas fa-book text-xs"></i> Research</div>
+<div class="flex items-center gap-1"><i class="fas fa-graduation-cap text-xs"></i> Course</div>
+</div>
+<div class="flex flex-wrap gap-x-4 gap-y-2 items-center pl-[3.25rem] sm:pl-0">
+<div class="flex items-center gap-1"><i class="far fa-circle text-xs"></i> In Progress</div>
+</div>
+</div>
+<div class="space-y-12">
+<article class="group relative">
+<div class="w-12 h-12 rounded-2xl bg-slate-200 dark:bg-slate-800 flex items-center justify-center mb-4 text-2xl text-slate-800 dark:text-white shadow-sm">
+<i class="fab fa-apple"></i>
+</div>
+<h2 class="text-xl font-semibold mb-2 text-slate-900 dark:text-slate-100 group-hover:text-primary dark:group-hover:text-blue-400 transition-colors">
+                    Apple Internal FEA SIM Platform
+                </h2>
+<div class="flex gap-3 text-xs text-slate-500 dark:text-slate-500 mb-3 font-mono">
+<span title="Production"><i class="fas fa-cube"></i></span>
+<span title="Solo"><i class="fas fa-user"></i></span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                    This is the internship project I started from scratch solely during Summer 2024. The project was to develop a data platform for FEA simulations. The scope of the project includes building a web application with 6 microservices running on Kubernetes, which connects to OIDC, S3, Postgres, SLURM HPC, and more.
+                </p>
+</article>
+<article class="group relative pt-8 border-t border-slate-200 dark:border-slate-800/50">
+<div class="w-12 h-12 rounded-2xl bg-indigo-100 dark:bg-indigo-900/30 flex items-center justify-center mb-4 text-2xl text-indigo-600 dark:text-indigo-400 shadow-sm">
+<i class="fas fa-robot"></i>
+</div>
+<h2 class="text-xl font-semibold mb-2 text-slate-900 dark:text-slate-100 group-hover:text-primary dark:group-hover:text-blue-400 transition-colors">
+                   AI Code Assistant 
+                </h2>
+<div class="flex gap-3 text-xs text-slate-500 dark:text-slate-500 mb-3 font-mono">
+<span title="Research"><i class="fas fa-book"></i></span>
+<span title="Collaboration"><i class="fas fa-users"></i></span>
+<span title="In Progress"><i class="far fa-circle"></i></span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                    A collaborative research initiative focused on improving context retention in large language models for software development tasks. Implemented a custom transformer architecture and fine-tuned on a proprietary dataset of secure coding practices.
+                </p>
+</article>
+<article class="group relative pt-8 border-t border-slate-200 dark:border-slate-800/50">
+<div class="w-12 h-12 rounded-2xl bg-emerald-100 dark:bg-emerald-900/30 flex items-center justify-center mb-4 text-2xl text-emerald-600 dark:text-emerald-400 shadow-sm">
+<i class="fas fa-camera-retro"></i>
+</div>
+<h2 class="text-xl font-semibold mb-2 text-slate-900 dark:text-slate-100 group-hover:text-primary dark:group-hover:text-blue-400 transition-colors">
+                  PhotoPortfolio CMS
+               </h2>
+<div class="flex gap-3 text-xs text-slate-500 dark:text-slate-500 mb-3 font-mono">
+<span title="Just for Fun"><i class="fas fa-home"></i></span>
+<span title="Solo"><i class="fas fa-user"></i></span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                   A lightweight content management system designed specifically for photographers. Built with Next.js and Firebase, featuring automatic EXIF data extraction, smart image compression, and a drag-and-drop gallery organizer.
+               </p>
+</article>
+</div>
+</main>
+<div class="fixed bottom-6 right-6 z-50">
+<button class="p-3 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-white shadow-lg hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors" onclick="document.documentElement.classList.toggle('dark')">
+<span class="material-icons block dark:hidden">dark_mode</span>
+<span class="material-icons hidden dark:block">light_mode</span>
+</button>
+</div>
+
+</body></html>
+
+<!-- Message Board Mobile -->
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Message Board</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#3B82F6", // Blue accent color seen in active links
+              "background-light": "#F3F4F6",
+              "background-dark": "#0D1117", // Very dark blue/black background
+              "card-dark": "#161B22",
+              "text-muted": "#8B949E",
+              "grid-line": "#30363D",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+              sans: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              "xl": "1rem",
+            },
+            backgroundImage: {
+               // A subtle grid pattern for the background
+               'grid-pattern-dark': "linear-gradient(to right, #21262d 1px, transparent 1px), linear-gradient(to bottom, #21262d 1px, transparent 1px)",
+               'grid-pattern-light': "linear-gradient(to right, #e5e7eb 1px, transparent 1px), linear-gradient(to bottom, #e5e7eb 1px, transparent 1px)",
+            }
+          },
+        },
+      };
+    </script>
+<style>::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #30363D; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #484F58; 
+        }
+        .grid-bg {
+            background-size: 40px 40px;
+        }.timeline-connector::before {
+            content: '';
+            position: absolute;
+            top: 48px;
+            left: 20px;bottom: -24px;
+            width: 1px;
+            background-color: #30363D;
+            z-index: 0;
+        }
+        .timeline-item:last-child .timeline-connector::before {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-300 font-sans min-h-screen flex flex-col transition-colors duration-200">
+<div class="fixed inset-0 pointer-events-none z-0 opacity-[0.4] dark:opacity-[0.3] grid-bg bg-grid-pattern-light dark:bg-grid-pattern-dark"></div>
+<div class="relative z-10 w-full max-w-md mx-auto min-h-screen flex flex-col p-6">
+<header class="flex justify-between items-center mb-8 text-sm font-medium">
+<nav class="flex space-x-4">
+<a class="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Home</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Blog</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Proj</a>
+<a class="text-primary font-bold" href="#">Board</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Chat</a>
+</nav>
+<a class="text-primary flex items-center group" href="#">
+<span class="material-icons-outlined text-base mr-1 transform group-hover:translate-x-1 transition-transform">login</span>
+                Login
+            </a>
+</header>
+<div class="mb-6">
+<div class="w-16 h-16 rounded-full overflow-hidden ring-2 ring-gray-200 dark:ring-gray-700 shadow-lg">
+<img alt="Profile Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfkj4ZJjsk8CJZMHb2_R6Ypr-NhKUpg4U7YebJ86_DE0o2giuOHr_N3VIPdwfD4bLkYP2zzUzVkaCjWMrHcYZ9-akWNkdOp8ALB_DAHQnY5d-k9GUUI-LnluYj3D3IH59pV7xQXcoXBqghdhzJVPE6RmGZS1ibwGUz5t-ysRAhATDKg-PA7kQB1XwgfQ3qJ1yT1MaA_PORuDCpuZgp6HVeWChVPea536nxoYX7fTND3yfW-t49LAXb-qSFjvGczDxgbd6BRoJ9RKbq"/>
+</div>
+</div>
+<section class="mb-10">
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Message Board</h1>
+<p class="text-gray-600 dark:text-text-muted leading-relaxed text-sm">
+                Welcome to my message board! Feel free to leave any message here. Your message will be displayed on this page to everyone.
+            </p>
+</section>
+<div class="border border-gray-300 dark:border-grid-line rounded-xl p-6 mb-12 bg-white/50 dark:bg-card-dark/30 backdrop-blur-sm flex items-center space-x-4 group cursor-pointer hover:border-primary/50 transition-colors">
+<span class="material-icons-outlined text-4xl text-gray-400 dark:text-gray-500 group-hover:text-primary transition-colors">account_circle</span>
+<span class="text-gray-500 dark:text-gray-500 text-sm">Please login to leave a message.</span>
+</div>
+<div class="space-y-8">
+<div class="timeline-item relative pl-0">
+<div class="timeline-connector absolute top-0 left-0 h-full w-full pointer-events-none"></div>
+<div class="flex gap-4 relative z-10">
+<div class="flex-shrink-0">
+<img alt="zaimengli avatar" class="w-10 h-10 rounded-full object-cover border border-gray-200 dark:border-gray-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg5o7k3Fyxc_iy0uPBBmB_Jzt7PKULZlyzS6jVsyLljXL3PZnMLn7pzOZWoMZY5PZ8aDm1EbExuZRYiIscwdj3pTyNBhO8H-RkYMEldmgIHzids2_tM2V3T7DIsHEmRm0dELyCEPZmx4jjLZOqXwEVtEZ3LL14DyIl14LFh-9kvUzAZD2DvKPhKPmuP36gvUtOgwZqw3XD1-3QLLTk5JubBi18HfIVrTHkAMOUmIq5U3le90y-nO43LkRBE8W321CdDWttrD0H6W3k"/>
+</div>
+<div class="flex-1 pb-4">
+<div class="flex items-baseline space-x-2 mb-1">
+<span class="text-gray-900 dark:text-gray-200 font-medium">zaimengli</span>
+<span class="text-xs text-gray-500 dark:text-gray-600">2 months ago</span>
+</div>
+<p class="text-gray-700 dark:text-gray-400 text-sm leading-relaxed">
+                            The chat part is awesome, I have think about similar idea but this one surpasses my expectations.
+                        </p>
+</div>
+</div>
+</div>
+<div class="timeline-item relative pl-0">
+<div class="timeline-connector absolute top-0 left-0 h-full w-full pointer-events-none"></div>
+<div class="flex gap-4 relative z-10">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 border border-gray-300 dark:border-gray-700 flex items-center justify-center text-xs font-bold text-gray-500">
+                        BB
+                    </div>
+<div class="flex-1 pb-4">
+<div class="flex items-baseline space-x-2 mb-1">
+<span class="text-gray-900 dark:text-gray-200 font-medium">bro big</span>
+<span class="text-xs text-gray-500 dark:text-gray-600">7 months ago</span>
+</div>
+<p class="text-gray-700 dark:text-gray-400 text-sm leading-relaxed">
+                            I like Harry
+                        </p>
+</div>
+</div>
+</div>
+<div class="timeline-item relative pl-0">
+<div class="timeline-connector absolute top-0 left-0 h-full w-full pointer-events-none"></div>
+<div class="flex gap-4 relative z-10">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-indigo-900/50 border border-indigo-700/50 flex items-center justify-center text-xs font-bold text-indigo-300">
+                        项
+                    </div>
+<div class="flex-1 pb-4">
+<div class="flex items-baseline space-x-2 mb-1">
+<span class="text-gray-900 dark:text-gray-200 font-medium">项凌峰</span>
+<span class="text-xs text-gray-500 dark:text-gray-600">7 months ago</span>
+</div>
+<p class="text-gray-700 dark:text-gray-400 text-sm leading-relaxed">
+                            Fantastic, especially the * chat
+                        </p>
+</div>
+</div>
+</div>
+</div>
+<div class="h-20"></div>
+</div>
+<script>
+        // Simple script to toggle dark mode for demonstration purposes
+        // In a real app, this would check system preference or local storage
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+
+</body></html>
+
+<!-- Design System Spec -->
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Personal Portfolio Design System</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#3b82f6", // Blue accent as seen in screenshot (Login, Blue tags)
+              "background-light": "#f5f5f5", // Light mode background fallback
+              "background-dark": "#0D0D0D", // Dark mode background from screenshot
+              "surface-dark": "#161616", // Slightly lighter for cards
+              "grid-line": "#1A1A1A", // Grid line color
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              'xl': '1rem',
+              '2xl': '1.5rem',
+            },
+            backgroundImage: {
+                'grid-pattern': "linear-gradient(to right, #1f1f1f 1px, transparent 1px), linear-gradient(to bottom, #1f1f1f 1px, transparent 1px)",
+                'grid-pattern-light': "linear-gradient(to right, #e5e5e5 1px, transparent 1px), linear-gradient(to bottom, #e5e5e5 1px, transparent 1px)",
+            }
+          },
+        },
+      };
+    </script>
+<style>.bg-grid {
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 font-sans min-h-screen transition-colors duration-300">
+<div class="fixed inset-0 pointer-events-none z-0 opacity-10 dark:opacity-20 bg-grid-pattern-light dark:bg-grid-pattern bg-grid"></div>
+<div class="relative z-10 max-w-4xl mx-auto px-6 py-8">
+<nav class="flex justify-between items-center mb-16 text-sm font-medium">
+<ul class="flex space-x-6 text-gray-500 dark:text-gray-400">
+<li><a class="text-primary hover:text-blue-600 transition" href="#">Home</a></li>
+<li><a class="hover:text-gray-900 dark:hover:text-gray-200 transition" href="#">Blog</a></li>
+<li><a class="hover:text-gray-900 dark:hover:text-gray-200 transition" href="#">Proj</a></li>
+<li><a class="hover:text-gray-900 dark:hover:text-gray-200 transition" href="#">Board</a></li>
+<li><a class="hover:text-gray-900 dark:hover:text-gray-200 transition" href="#">Chat</a></li>
+</ul>
+<a class="text-primary hover:text-blue-500 flex items-center gap-1 transition" href="#">
+<span class="material-icons-outlined text-sm">login</span> Login
+            </a>
+</nav>
+<section class="mb-20">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="relative group">
+<div class="w-32 h-32 rounded-full overflow-hidden border-2 border-gray-200 dark:border-gray-800 shadow-lg">
+<img alt="Profile Picture" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvtjc1n13_lxg9hNHW09mhNRwCnoINOGT6rR0pYLOgEVTR6Ei1ylw7CGfrbzADYc5byhl8X466oLJZHMMY3U3f_Kc57smXcUr7pz36dofzAKLmVRpw-RRbTRulCW53PfSxuRfPxlrapVALKLYkYa_TQzRM0eVgbg-xHbsQ2MTyIxWWTL3tbcgrGSFGkIiF2aFLqknkASiA7NAM_jtev2nFu5ekiwAcKyEeHegkuVjWUBzMSiqQwzRH5izcZI-_GUHXd-vmaFwKTeWj"/>
+</div>
+<div class="absolute top-0 left-full ml-4 bg-primary text-white text-xs px-3 py-2 rounded-lg whitespace-nowrap shadow-lg animate-bounce hidden md:block">
+                        Chat with my Digital Twin
+                        <div class="absolute top-1/2 right-full -mt-1 border-4 border-transparent border-r-primary"></div>
+</div>
+</div>
+<div class="flex-1">
+<h1 class="text-4xl font-bold mb-4 flex flex-wrap gap-2 items-center">
+<span>&lt;Developer /&gt;,</span>
+<span class="relative inline-block border border-dashed border-gray-400 dark:border-gray-600 px-2 py-1 rounded">
+                            Photographer
+<span class="absolute -top-1 -left-1 w-2 h-2 bg-white border border-primary"></span>
+<span class="absolute -top-1 -right-1 w-2 h-2 bg-white border border-primary"></span>
+<span class="absolute -bottom-1 -left-1 w-2 h-2 bg-white border border-primary"></span>
+<span class="absolute -bottom-1 -right-1 w-2 h-2 bg-white border border-primary"></span>
+</span>
+</h1>
+<div class="flex flex-wrap gap-2 mb-6 text-primary text-lg font-medium">
+<span>#CloudComputing</span>
+<span>#ArtificialIntelligence</span>
+<span>#Musician</span>
+<span>#Photographer</span>
+<span>#Gemini</span>
+<span>#ENTJ</span>
+</div>
+<div class="prose dark:prose-invert max-w-none text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
+<p class="mb-4">Ni hao! This is Harry!</p>
+<p>
+                            I am a Software Engineer at NVIDIA, working on the TensorRT Cloud team. I hold a Master's degree in Software Engineering from Carnegie Mellon University, as well as a Bachelor's degree in Computer Science and Data Science with a concentration in Artificial Intelligence. My interests are in cloud infra and full stack development.
+                        </p>
+</div>
+<div class="flex gap-4 text-gray-400 hover:text-gray-600 dark:hover:text-gray-200">
+<a class="hover:text-white transition" href="#"><span class="material-icons-outlined text-2xl">person</span></a>
+<a class="hover:text-white transition" href="#"><i class="fab fa-linkedin text-2xl"></i></a>
+<a class="hover:text-white transition" href="#"><span class="material-icons-outlined text-2xl">email</span></a>
+<a class="hover:text-white transition" href="#"><i class="fab fa-github text-2xl"></i></a>
+</div>
+</div>
+</div>
+</section>
+<section class="mb-20">
+<h2 class="text-3xl font-bold mb-4">Project</h2>
+<p class="text-gray-600 dark:text-gray-400 mb-8 max-w-2xl">
+                Hey! Come and check out my awesome projects here. If you are interested in any of them, feel free to contact me!
+            </p>
+<div class="flex flex-wrap gap-y-2 gap-x-4 text-xs text-gray-500 dark:text-gray-500 mb-10 p-4 border border-gray-200 dark:border-gray-800 rounded-xl bg-white/50 dark:bg-surface-dark/50 backdrop-blur-sm">
+<span class="font-semibold text-gray-700 dark:text-gray-300">Legend:</span>
+<span class="flex items-center gap-1"><i class="fas fa-cube"></i> Production</span>
+<span class="flex items-center gap-1"><i class="fas fa-users"></i> Collaboration</span>
+<span class="flex items-center gap-1"><i class="fas fa-user-tie"></i> Leader</span>
+<span class="flex items-center gap-1"><i class="fas fa-user"></i> Solo</span>
+<span class="flex items-center gap-1"><i class="fas fa-home"></i> Just for Fun</span>
+<span class="flex items-center gap-1"><i class="fas fa-book"></i> Research</span>
+<span class="flex items-center gap-1"><i class="fas fa-university"></i> Course</span>
+<span class="flex items-center gap-1"><i class="far fa-circle"></i> In Progress</span>
+</div>
+<div class="relative group">
+<div class="absolute left-6 top-16 bottom-0 w-px bg-gray-200 dark:bg-gray-800 -z-10 group-last:hidden"></div>
+<div class="flex gap-6 mb-12">
+<div class="flex-shrink-0">
+<div class="w-12 h-12 rounded-full bg-white dark:bg-gray-800 flex items-center justify-center border border-gray-200 dark:border-gray-700 shadow-sm z-10 relative">
+<i class="fab fa-apple text-xl text-gray-900 dark:text-gray-100"></i>
+</div>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-1">Apple Internal FEA SIM Platform</h3>
+<div class="flex gap-3 text-xs text-gray-500 mb-3">
+<span class="flex items-center gap-1"><i class="fas fa-cube"></i> Production</span>
+<span class="flex items-center gap-1"><i class="fas fa-user"></i> Solo</span>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed max-w-2xl">
+                            This is the internship project I started from scratch solely during Summer 2024. The project was to develop a data platform for FEA simulations. The scope of the project includes building a web application with 6 microservices running on Kubernetes, which connects to OIDC, S3, Postgres, SLURM HPC.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<section class="mb-20">
+<h2 class="text-3xl font-bold mb-4">Message Board</h2>
+<p class="text-gray-600 dark:text-gray-400 mb-8 max-w-2xl">
+                Welcome to my message board! Feel free to leave any message here. Your message will be displayed on this page to everyone.
+            </p>
+<div class="bg-white/50 dark:bg-surface-dark/30 border border-gray-200 dark:border-gray-800 rounded-xl p-6 mb-12 backdrop-blur-sm">
+<div class="flex items-center gap-4 text-gray-400">
+<span class="material-icons-outlined text-4xl">person_outline</span>
+<span class="text-sm">Please login to leave a message.</span>
+</div>
+</div>
+<div class="space-y-8 pl-2">
+<div class="relative pl-8 border-l border-gray-200 dark:border-gray-800 pb-8 last:border-0 last:pb-0">
+<div class="absolute -left-5 top-0 w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-800 border-2 border-white dark:border-background-dark overflow-hidden">
+<img alt="User avatar" class="w-full h-full object-cover opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYPlDf56kfDRKSTVbF6owLSYwnEybBSxzqW7LgKmfYtupfxhmwIaTX9Xzl4PR1cB24efxsD5nsPi2MjBs6pjlhgs71RR_kgLq49dqAQLH8arig82XyZnbDaAk8NDuhHKme4hb8NNVG4QOYG-4iMIlPAL3PTLTMEnkFR4GuPhbJW3SvSmsJQCMvcc5t3baKrURw-DV9RRrfhv94b8r8H_X8T8QFf6XmwCLm6rLxJX1tpKx_IalUI7EKirGdOYzKeo0voQJMOPjTMgYM"/>
+</div>
+<div class="flex items-baseline gap-2 mb-1">
+<h4 class="font-medium text-gray-900 dark:text-gray-200">zaimengli</h4>
+<span class="text-xs text-gray-500">2 months ago</span>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-sm">
+                        The chat part is awesome, I have think about similar idea but this one surpasses my expectations.
+                    </p>
+</div>
+<div class="relative pl-8 border-l border-gray-200 dark:border-gray-800 pb-8 last:border-0 last:pb-0">
+<div class="absolute -left-[1px] top-4 w-2 h-[1px] bg-gray-200 dark:bg-gray-800"></div>
+<div class="flex items-baseline gap-2 mb-1">
+<h4 class="font-medium text-gray-900 dark:text-gray-200">bro big</h4>
+<span class="text-xs text-gray-500">7 months ago</span>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-sm">
+                        I like Harry
+                    </p>
+</div>
+<div class="relative pl-8 border-l border-gray-200 dark:border-gray-800 pb-0 last:border-0 last:pb-0">
+<div class="absolute -left-[1px] top-4 w-2 h-[1px] bg-gray-200 dark:bg-gray-800"></div>
+<div class="flex items-baseline gap-2 mb-1">
+<h4 class="font-medium text-gray-900 dark:text-gray-200">项凌峰</h4>
+<span class="text-xs text-gray-500">7 months ago</span>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-sm">
+                        Fantastic, especially the * chat
+                    </p>
+</div>
+</div>
+</section>
+<div class="h-20"></div>
+</div>
+<div class="fixed top-4 right-4 z-50">
+<button class="bg-gray-200 dark:bg-gray-800 text-gray-800 dark:text-gray-200 p-2 rounded-full shadow-lg border border-gray-300 dark:border-gray-700" id="theme-toggle">
+<span class="material-icons-outlined text-xl block dark:hidden">dark_mode</span>
+<span class="material-icons-outlined text-xl hidden dark:block">light_mode</span>
+</button>
+</div>
+<script>
+        // Theme toggle logic for the demo
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        // Check for saved theme preference or system preference
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+        themeToggleBtn.addEventListener('click', function() {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('color-theme', 'light');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('color-theme', 'dark');
+            }
+        });
+    </script>
+
+</body></html>

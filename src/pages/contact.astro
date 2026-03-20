@@ -1,0 +1,79 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+import { ui } from '../i18n/ui';
+import { t, type Lang } from '../i18n/utils';
+
+const lang: Lang = 'zh';
+const copy = ui[lang];
+---
+
+<BaseLayout lang={lang} title={`${copy.contact.label} | ${copy.site.title}`} description={copy.contact.description}>
+  <section class="space-y-10">
+    <header class="space-y-3">
+      <p class="text-xs font-mono text-primary">{copy.contact.label}</p>
+      <h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white md:text-4xl">{copy.contact.title}</h1>
+      <p class="text-sm text-gray-600 dark:text-gray-400 md:text-base">{copy.contact.description}</p>
+    </header>
+
+    <div class="grid gap-6 md:grid-cols-2">
+      <div class="space-y-4">
+        <div class="rounded-xl border border-gray-200 bg-white/70 p-5 dark:border-white/10 dark:bg-card-dark/60">
+          <h2 class="text-lg font-semibold text-gray-900 dark:text-white">{copy.contact.cards.email}</h2>
+          <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">{SITE.email}</p>
+        </div>
+        <div class="rounded-xl border border-gray-200 bg-white/70 p-5 dark:border-white/10 dark:bg-card-dark/60">
+          <h2 class="text-lg font-semibold text-gray-900 dark:text-white">{copy.contact.cards.phone}</h2>
+          <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">{SITE.phone}</p>
+        </div>
+        <div class="rounded-xl border border-gray-200 bg-white/70 p-5 dark:border-white/10 dark:bg-card-dark/60">
+          <h2 class="text-lg font-semibold text-gray-900 dark:text-white">{copy.contact.cards.social}</h2>
+          <a class="mt-2 inline-flex text-sm text-primary hover:text-blue-500" href={SITE.social.linkedin} rel="noreferrer" target="_blank">
+            {t(lang, 'common.linkedin')}
+          </a>
+        </div>
+      </div>
+
+      <form class="rounded-xl border border-gray-200 bg-white/70 p-6 dark:border-white/10 dark:bg-card-dark/60">
+        <div class="space-y-4">
+          <div>
+            <label class="text-sm font-medium text-gray-700 dark:text-gray-300" for="name">{copy.contact.form.name}</label>
+            <input
+              class="mt-2 w-full rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm text-gray-700 focus:border-primary focus:outline-none dark:border-white/10 dark:bg-card-dark dark:text-gray-200"
+              id="name"
+              name="name"
+              type="text"
+              placeholder={copy.contact.form.namePlaceholder}
+            />
+          </div>
+          <div>
+            <label class="text-sm font-medium text-gray-700 dark:text-gray-300" for="email">{copy.contact.form.email}</label>
+            <input
+              class="mt-2 w-full rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm text-gray-700 focus:border-primary focus:outline-none dark:border-white/10 dark:bg-card-dark dark:text-gray-200"
+              id="email"
+              name="email"
+              type="email"
+              placeholder={copy.contact.form.emailPlaceholder}
+            />
+          </div>
+          <div>
+            <label class="text-sm font-medium text-gray-700 dark:text-gray-300" for="message">{copy.contact.form.message}</label>
+            <textarea
+              class="mt-2 min-h-[140px] w-full rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm text-gray-700 focus:border-primary focus:outline-none dark:border-white/10 dark:bg-card-dark dark:text-gray-200"
+              id="message"
+              name="message"
+              placeholder={copy.contact.form.messagePlaceholder}
+            ></textarea>
+          </div>
+          <p class="text-xs text-gray-500 dark:text-gray-400">{copy.contact.form.hint}</p>
+          <button
+            class="w-full rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-white shadow-lg shadow-blue-500/20 transition-all hover:-translate-y-0.5"
+            type="button"
+          >
+            {copy.contact.form.submit}
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+</BaseLayout>

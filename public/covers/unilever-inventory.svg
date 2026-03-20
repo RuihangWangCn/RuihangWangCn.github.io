@@ -1,0 +1,35 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#0A2B4E"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity="0.16">
+    <path d="M0 170H1600" stroke="#E0F2FE" stroke-width="2"/>
+    <path d="M0 340H1600" stroke="#E0F2FE" stroke-width="2"/>
+    <path d="M0 510H1600" stroke="#E0F2FE" stroke-width="2"/>
+    <path d="M0 680H1600" stroke="#E0F2FE" stroke-width="2"/>
+    <path d="M220 0V900" stroke="#E0F2FE" stroke-width="2"/>
+    <path d="M560 0V900" stroke="#E0F2FE" stroke-width="2"/>
+    <path d="M900 0V900" stroke="#E0F2FE" stroke-width="2"/>
+    <path d="M1240 0V900" stroke="#E0F2FE" stroke-width="2"/>
+  </g>
+  <rect x="190" y="520" width="218" height="160" rx="26" fill="#CFFAFE" fill-opacity="0.82"/>
+  <rect x="428" y="442" width="218" height="238" rx="26" fill="#7DD3FC" fill-opacity="0.7"/>
+  <rect x="666" y="372" width="218" height="308" rx="26" fill="#38BDF8" fill-opacity="0.72"/>
+  <rect x="904" y="478" width="218" height="202" rx="26" fill="#CFFAFE" fill-opacity="0.72"/>
+  <rect x="1142" y="312" width="218" height="368" rx="26" fill="#0EA5E9" fill-opacity="0.78"/>
+  <path d="M206 288C338 288 386 228 516 228C644 228 692 346 830 346C964 346 1010 188 1144 188C1272 188 1336 272 1458 272" stroke="#F8FAFC" stroke-width="14" stroke-linecap="round"/>
+  <path d="M206 210C334 210 396 142 532 142C676 142 732 266 866 266C1018 266 1064 110 1198 110C1318 110 1380 190 1458 190" stroke="#BAE6FD" stroke-width="8" stroke-linecap="round" opacity="0.88"/>
+  <circle cx="228" cy="194" r="16" fill="#F8FAFC"/>
+  <circle cx="530" cy="142" r="16" fill="#F8FAFC"/>
+  <circle cx="860" cy="266" r="16" fill="#F8FAFC"/>
+  <circle cx="1198" cy="110" r="16" fill="#F8FAFC"/>
+  <rect x="214" y="110" width="210" height="98" rx="28" fill="#F8FAFC" fill-opacity="0.14"/>
+  <path d="M266 160H372" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round"/>
+  <path d="M266 132H330" stroke="#BAE6FD" stroke-width="8" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="132" y1="96" x2="1452" y2="826" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#123A70"/>
+      <stop offset="0.5" stop-color="#0F5E9C"/>
+      <stop offset="1" stop-color="#0B2545"/>
+    </linearGradient>
+  </defs>
+</svg>

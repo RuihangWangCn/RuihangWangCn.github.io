@@ -1,0 +1,93 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../data/site';
+import { ui } from '../../i18n/ui';
+import { t, type Lang } from '../../i18n/utils';
+
+const lang: Lang = 'en';
+const copy = ui[lang];
+---
+
+<BaseLayout lang={lang} title={`${copy.resume.label} | ${copy.site.title}`} description="Resume overview of education, internships, and projects.">
+  <section class="space-y-10">
+    <header class="space-y-3">
+      <p class="text-xs font-mono text-primary">{copy.resume.label}</p>
+      <h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white md:text-4xl">{SITE.name}</h1>
+      <p class="text-sm text-gray-600 dark:text-gray-400 md:text-base">{copy.resume.subtitle}</p>
+      <div class="flex flex-wrap gap-4 text-sm text-gray-500 dark:text-gray-400">
+        <span>{t(lang, 'common.emailLabel')} {SITE.email}</span>
+        <span>{t(lang, 'common.phoneLabel')} {SITE.phone}</span>
+      </div>
+    </header>
+
+    <section class="rounded-xl border border-gray-200 bg-white/70 p-6 dark:border-white/10 dark:bg-card-dark/60">
+      <h2 class="text-xl font-semibold text-gray-900 dark:text-white">{copy.resume.sections.education}</h2>
+      <div class="mt-4 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+        <p class="font-semibold text-gray-900 dark:text-gray-100">Southwestern University of Finance and Economics | 2023.09 - Present</p>
+        <p>Financial Management (Double Degree)</p>
+        <p>GPA: 3.6/4.0</p>
+        <p>Honors: Two Academic Scholarships, IELTS 7.5</p>
+        <p>Core Courses: Principles of Management, Organizational Behavior, Money and Banking, Intermediate Macroeconomics, Intermediate Microeconomics, Java Fundamentals, SQL Fundamentals, Python Data Analysis</p>
+      </div>
+    </section>
+
+    <section class="rounded-xl border border-gray-200 bg-white/70 p-6 dark:border-white/10 dark:bg-card-dark/60">
+      <h2 class="text-xl font-semibold text-gray-900 dark:text-white">{copy.resume.sections.internships}</h2>
+      <div class="mt-6 space-y-6">
+        <div>
+          <p class="font-semibold text-gray-900 dark:text-gray-100">Bank of China | Assistant Client Manager | Chengdu</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400">2024.07 - 2024.09</p>
+          <ul class="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+            <li>Organized client financial documents and built a structured database with standardized risk points to improve cross-team communication.</li>
+            <li>Reviewed regulatory requirements and workflow risk nodes, drafting optimization suggestions to improve risk recognition accuracy and compliance.</li>
+            <li>Built a risk-control matrix and early-warning mechanism to reduce manual review and improve processing efficiency.</li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold text-gray-900 dark:text-gray-100">BOCI | Capital Markets Intern | Hong Kong</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400">2024.12 - 2025.02</p>
+          <ul class="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+            <li>Tracked yield curves, credit spreads, and policy events to support pricing decisions and issuance timing for cross-border bonds.</li>
+            <li>Maintained peer-issuer databases and term comparison tables, producing 17 market and credit briefs across multiple industries.</li>
+            <li>Applied a conclusion-evidence-risk framework to standardize analysis and improve reuse efficiency.</li>
+            <li>Marked data sources and assumptions for each conclusion to ensure consistency and traceability.</li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold text-gray-900 dark:text-gray-100">Unilever | Supply Chain Intern | Stockholm</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400">2025.06 - 2025.09</p>
+          <ul class="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+            <li>Built a core KPI framework with unified definitions and weekly tracking for supply chain performance.</li>
+            <li>Designed a root-cause analysis chain for shortages and overstock, producing prioritized replenishment actions.</li>
+            <li>Aligned replenishment parameters and safety stock with cross-functional teams, reducing overstock by 10%.</li>
+            <li>Documented standardized workflows and templates for anomaly detection and root-cause analysis.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="rounded-xl border border-gray-200 bg-white/70 p-6 dark:border-white/10 dark:bg-card-dark/60">
+      <h2 class="text-xl font-semibold text-gray-900 dark:text-white">{copy.resume.sections.projects}</h2>
+      <div class="mt-4 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+        <p class="font-semibold text-gray-900 dark:text-gray-100">Undergraduate Innovation Project: Yibin Sorghum Liquor Order-Farming Study (National Project)</p>
+        <p>Time: 2024.04 - 2025.12</p>
+        <p>Role: Data Analysis & Survey Design Lead | Locations: Yibin, Chengdu, Luzhou</p>
+      </div>
+      <ul class="mt-4 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+        <li>Designed a mixed-method study with surveys and interviews, building a reusable item bank and covering contract awareness and fulfillment behavior.</li>
+        <li>Led interviews with procurement leads, brokers, and growers to map process frictions and solutions.</li>
+        <li>Cleaned and analyzed data with visualizations to surface key variables and risks for reports and presentations.</li>
+        <li>Applied SWOT scoring and a SPACE matrix to support strategic positioning and prioritization.</li>
+        <li>Proposed a governance roadmap covering risk-sharing, technical support, and digital oversight.</li>
+      </ul>
+    </section>
+
+    <section class="rounded-xl border border-gray-200 bg-white/70 p-6 dark:border-white/10 dark:bg-card-dark/60">
+      <h2 class="text-xl font-semibold text-gray-900 dark:text-white">{copy.resume.sections.skills}</h2>
+      <div class="mt-4 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+        <p>Languages: Chinese (Native), English (Proficient)</p>
+        <p>Technical: Python, Stata, LaTeX, AI tools, Java (basic)</p>
+      </div>
+    </section>
+  </section>
+</BaseLayout>

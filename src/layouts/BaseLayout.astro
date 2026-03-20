@@ -1,0 +1,90 @@
+---
+import '../styles/global.css';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import { SITE } from '../data/site';
+import { ui } from '../i18n/ui';
+import { getLangFromUrl, withLangPath, type Lang } from '../i18n/utils';
+
+interface Props {
+  title?: string;
+  description?: string;
+  lang?: Lang;
+}
+
+const lang = Astro.props.lang ?? getLangFromUrl(Astro.url.pathname);
+const siteCopy = ui[lang].site;
+const { title = siteCopy.title, description = siteCopy.description } = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, SITE.url).toString();
+const zhURL = new URL(withLangPath('zh', Astro.url.pathname), SITE.url).toString();
+const enURL = new URL(withLangPath('en', Astro.url.pathname), SITE.url).toString();
+---
+
+<!doctype html>
+<html lang={lang === 'en' ? 'en' : 'zh-CN'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+    <link rel="alternate" hreflang="zh" href={zhURL} />
+    <link rel="alternate" hreflang="en" href={enURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:image" content={`${SITE.url}/og-image.jpg`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="alternate" type="application/rss+xml" href="/rss.xml" title={`${SITE.name} 博客`} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <script is:inline>
+      (() => {
+        const langKey = 'lang';
+        if (window.location.pathname === '/') {
+          try {
+            const preferred = localStorage.getItem(langKey);
+            if (preferred === 'en') {
+              window.location.replace('/en');
+              return;
+            }
+          } catch (error) {
+            console.warn('Language preference could not be read.', error);
+          }
+        }
+        const storageKey = 'color-theme';
+        const root = document.documentElement;
+        const saved = (() => {
+          try {
+            return localStorage.getItem(storageKey);
+          } catch (error) {
+            return null;
+          }
+        })();
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const theme = saved || (prefersDark ? 'dark' : 'light');
+        if (theme === 'dark') {
+          root.classList.add('dark');
+        } else {
+          root.classList.remove('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="min-h-screen font-sans text-stone-950 antialiased transition-colors duration-300 dark:text-stone-100">
+    <div class="relative z-10 min-h-screen">
+      <div class="content-wrapper flex min-h-screen flex-col">
+        <Navbar lang={lang} />
+        <main class="mx-auto flex w-full max-w-6xl flex-1 px-6 pb-20 pt-12 sm:px-8 sm:pt-14 lg:px-12">
+          <slot />
+        </main>
+        <Footer lang={lang} />
+      </div>
+    </div>
+  </body>
+</html>

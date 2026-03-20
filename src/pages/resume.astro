@@ -1,0 +1,93 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+import { ui } from '../i18n/ui';
+import { type Lang } from '../i18n/utils';
+
+const lang: Lang = 'zh';
+const copy = ui[lang];
+---
+
+<BaseLayout lang={lang} title={`${copy.resume.label} | ${copy.site.title}`} description="王睿航的教育背景、实习经历与项目经历。">
+  <section class="space-y-10">
+    <header class="space-y-3">
+      <p class="text-xs font-mono text-primary">{copy.resume.label}</p>
+      <h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white md:text-4xl">{SITE.name}</h1>
+      <p class="text-sm text-gray-600 dark:text-gray-400 md:text-base">{copy.resume.subtitle}</p>
+      <div class="flex flex-wrap gap-4 text-sm text-gray-500 dark:text-gray-400">
+        <span>{copy.common.emailLabel}{SITE.email}</span>
+        <span>{copy.common.phoneLabel}{SITE.phone}</span>
+      </div>
+    </header>
+
+    <section class="rounded-xl border border-gray-200 bg-white/70 p-6 dark:border-white/10 dark:bg-card-dark/60">
+      <h2 class="text-xl font-semibold text-gray-900 dark:text-white">{copy.resume.sections.education}</h2>
+      <div class="mt-4 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+        <p class="font-semibold text-gray-900 dark:text-gray-100">西南财经大学 | 2023.09 - 至今</p>
+        <p>金融管理双学位</p>
+        <p>GPA: 3.6/4.0</p>
+        <p>荣誉：两次学业奖学金，雅思 7.5</p>
+        <p>核心课程：管理学原理，组织行为学，货币银行学，中级宏观经济学，中级微观经济学，Java基础，SQL基础，Python数据分析</p>
+      </div>
+    </section>
+
+    <section class="rounded-xl border border-gray-200 bg-white/70 p-6 dark:border-white/10 dark:bg-card-dark/60">
+      <h2 class="text-xl font-semibold text-gray-900 dark:text-white">{copy.resume.sections.internships}</h2>
+      <div class="mt-6 space-y-6">
+        <div>
+          <p class="font-semibold text-gray-900 dark:text-gray-100">中国银行 | 客户经理助理 | 成都</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400">2024.07 - 2024.09</p>
+          <ul class="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+            <li>系统化整理客户财务资料，建立结构化数据库与标准化风险要点清单，改善跨部门沟通质量。</li>
+            <li>梳理监管要求与流程风险节点，撰写优化建议报告，提升风险识别准确率，确保业务执行合规性。</li>
+            <li>建立风险-控制对应矩阵并设计预警机制，减少人工复核工作量，提升业务处理时效。</li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold text-gray-900 dark:text-gray-100">中银国际 | 资本市场实习生 | 香港</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400">2024.12 - 2025.02</p>
+          <ul class="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+            <li>跟踪利率曲线、信用利差及政策事件动态，建立日常监测机制，为跨境债券承销提供定价判断与发行窗口建议。</li>
+            <li>维护发行人可比数据库及条款对比表，独立完成17份市场与信用简报，覆盖29家发行人和8个行业。</li>
+            <li>使用结论-证据-风险提示框架标准化分析模板，提升内容更新效率与复用率，降低信息噪声。</li>
+            <li>为分析结论标注数据来源与假设边界，确保材料一致性与可追溯性，降低后续沟通成本。</li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-semibold text-gray-900 dark:text-gray-100">联合利华 | 供应链实习生 | 斯德哥尔摩</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400">2025.06 - 2025.09</p>
+          <ul class="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+            <li>构建供应链核心指标体系，建立统一口径与周度跟踪机制，形成可持续监控框架。</li>
+            <li>设计缺货与积压归因分析链路，输出补货节奏与库存结构优先级清单。</li>
+            <li>联合采购与生产团队优化补货参数与安全库存设置，库存积压减少10%。</li>
+            <li>沉淀异常识别与归因分析的标准流程与模板，提升团队协作效率。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="rounded-xl border border-gray-200 bg-white/70 p-6 dark:border-white/10 dark:bg-card-dark/60">
+      <h2 class="text-xl font-semibold text-gray-900 dark:text-white">{copy.resume.sections.projects}</h2>
+      <div class="mt-4 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+        <p class="font-semibold text-gray-900 dark:text-gray-100">大学生创新训练项目：宜宾高粱酒业订单农业研究（国家级立项）</p>
+        <p>时间：2024.04 - 2025.12</p>
+        <p>角色：数据分析、问卷设计负责人 | 地点：宜宾、成都、泸州</p>
+      </div>
+      <ul class="mt-4 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+        <li>设计并执行混合研究方法，完成30份有效问卷并建立可复用题项库，涵盖合同认知与履约行为等维度。</li>
+        <li>主导产业链多角色深度访谈，梳理业务流程摩擦点与解决方案，补充问卷数据解释深度。</li>
+        <li>负责数据清洗与统计分析，通过可视化图表提炼关键变量与风险发现，支持研究报告与路演展示。</li>
+        <li>运用SWOT量化评分与SPACE矩阵进行战略定位分析，为策略优先级排序提供依据。</li>
+        <li>提出治理优化路线图，围绕风险分担、技术支撑等主线给出可落地建议。</li>
+      </ul>
+    </section>
+
+    <section class="rounded-xl border border-gray-200 bg-white/70 p-6 dark:border-white/10 dark:bg-card-dark/60">
+      <h2 class="text-xl font-semibold text-gray-900 dark:text-white">{copy.resume.sections.skills}</h2>
+      <div class="mt-4 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+        <p>语言：英语（熟练）、中文（母语）</p>
+        <p>技术技能：Python、Stata、LaTeX、AI运用、Java基础</p>
+      </div>
+    </section>
+  </section>
+</BaseLayout>

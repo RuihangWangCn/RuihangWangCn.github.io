@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import { projects } from '../../data/projects';
+import { ui } from '../../i18n/ui';
+import { type Lang } from '../../i18n/utils';
+
+const lang: Lang = 'en';
+const copy = ui[lang];
+---
+
+<BaseLayout lang={lang} title={`${copy.projects.label} | ${copy.site.title}`} description={copy.projects.description}>
+  <section class="space-y-10">
+    <header class="space-y-3">
+      <p class="text-xs font-mono text-primary">{copy.projects.label}</p>
+      <h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white md:text-4xl">{copy.projects.title}</h1>
+      <p class="text-sm text-gray-600 dark:text-gray-400 md:text-base">{copy.projects.description}</p>
+    </header>
+
+    <div class="flex flex-wrap gap-2 text-xs text-gray-500 dark:text-gray-400">
+      {copy.projects.tags.map((tag) => (
+        <span class="rounded-full border border-gray-200 px-3 py-1 dark:border-white/10">{tag}</span>
+      ))}
+    </div>
+
+    <div class="grid gap-6">
+      {projects.map((project) => (
+        <ProjectCard project={project} lang={lang} />
+      ))}
+    </div>
+  </section>
+</BaseLayout>

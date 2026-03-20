@@ -1,0 +1,98 @@
+---
+import ThemeToggle from './ThemeToggle.astro';
+import { getLangFromUrl, t, withLangPath, type Lang } from '../i18n/utils';
+
+interface Props {
+  lang?: Lang;
+}
+
+const lang = Astro.props.lang ?? getLangFromUrl(Astro.url.pathname);
+const navLinks = [
+  { href: '/', label: t(lang, 'nav.home') },
+  { href: '/projects/', label: t(lang, 'nav.projects') },
+  { href: '/blog/', label: t(lang, 'nav.blog') },
+  { href: '/contact/', label: t(lang, 'nav.contact') }
+].map((link) => ({
+  ...link,
+  href: withLangPath(lang, link.href)
+}));
+const currentPath = Astro.url.pathname;
+const normalize = (path: string) => (path.length > 1 && path.endsWith('/') ? path.slice(0, -1) : path);
+const isActive = (href: string) => {
+  const target = normalize(href);
+  const current = normalize(currentPath);
+  if (target === '/' || target === '/en') {
+    return current === target;
+  }
+  return current.startsWith(target);
+};
+
+const otherLang: Lang = lang === 'zh' ? 'en' : 'zh';
+const toggleHref = withLangPath(otherLang, currentPath);
+---
+
+<header class="sticky top-0 z-30 w-full border-b border-stone-900/10 bg-background-light/70 backdrop-blur-xl dark:border-white/10 dark:bg-background-dark/72">
+  <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-4 sm:px-8 lg:px-12">
+    <div class="flex items-center gap-6">
+      <a
+        class="text-[0.72rem] font-medium uppercase tracking-[0.28em] text-stone-500 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-white"
+        href={withLangPath(lang, '/')}
+      >
+        {lang === 'zh' ? 'WANG RUIHANG / SITE' : 'RUIHANG WANG / SITE'}
+      </a>
+      <nav class="hidden flex-wrap items-center gap-5 text-sm font-medium md:flex">
+        {navLinks.map((link) => (
+          <a
+            class={isActive(link.href)
+              ? 'text-stone-950 dark:text-white'
+              : 'text-stone-500 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-white'}
+            href={link.href}
+            aria-current={isActive(link.href) ? 'page' : undefined}
+          >
+            {link.label}
+          </a>
+        ))}
+      </nav>
+    </div>
+    <div class="flex items-center gap-3">
+      {navLinks.map((link) => (
+        <a
+          class={isActive(link.href)
+            ? 'text-stone-950 dark:text-white md:hidden'
+            : 'text-stone-500 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-white md:hidden'}
+          href={link.href}
+          aria-current={isActive(link.href) ? 'page' : undefined}
+        >
+          {link.label}
+        </a>
+      ))}
+      <a
+        class="rounded-full border border-stone-900/10 px-3 py-2 text-[0.72rem] font-medium uppercase tracking-[0.16em] text-stone-500 transition-colors hover:text-stone-900 dark:border-white/10 dark:text-stone-400 dark:hover:text-white"
+        href={toggleHref}
+        data-lang-target={otherLang}
+        aria-label="切换语言"
+      >
+        <span class={lang === 'zh' ? 'text-stone-950 dark:text-white' : ''}>中</span>
+        <span class="mx-1 text-stone-400 dark:text-stone-600">/</span>
+        <span class={lang === 'en' ? 'text-stone-950 dark:text-white' : ''}>EN</span>
+      </a>
+      <ThemeToggle />
+    </div>
+  </div>
+</header>
+
+<script is:inline>
+  (() => {
+    const langKey = 'lang';
+    const toggle = document.querySelector('[data-lang-target]');
+    toggle?.addEventListener('click', (event) => {
+      const target = toggle.getAttribute('data-lang-target');
+      if (!target) return;
+      try {
+        localStorage.setItem(langKey, target);
+      } catch (error) {
+        console.warn('Language preference could not be saved.', error);
+      }
+    });
+  })();
+</script>

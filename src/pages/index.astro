@@ -1,0 +1,124 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContactIcons from '../components/ContactIcons.astro';
+import InternshipCard from '../components/InternshipCard.astro';
+import LatestUpdates from '../components/LatestUpdates.astro';
+import PhotoRibbon from '../components/PhotoRibbon.astro';
+import { SITE } from '../data/site';
+import { homePhotos } from '../data/homePhotos';
+import { ui } from '../i18n/ui';
+import { t, type Lang } from '../i18n/utils';
+import { getCollection } from 'astro:content';
+
+const lang: Lang = 'zh';
+const copy = ui[lang];
+const posts = (await getCollection('blog'))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 4);
+const photoItems = homePhotos.map((item) => ({
+  ...item,
+  alt: item.alt.zh
+}));
+---
+
+<BaseLayout lang={lang} title={copy.site.title} description={copy.site.description}>
+  <section class="w-full space-y-16">
+    <section class="grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-start">
+      <div class="space-y-8">
+        <p class="hero-kicker">个人网站 / 数字营销 / 创业中</p>
+        <div class="hero-top-row">
+          <div
+            class="hero-avatar-placeholder"
+            style="overflow:hidden;padding:6px;border-radius:30px;background:rgba(255,255,255,0.72);"
+          >
+            <img
+              src="/photos/avatar.png"
+              alt="王睿航头像"
+              loading="eager"
+              decoding="async"
+              style="display:block;width:100%;height:100%;object-fit:contain;border-radius:24px;background:white;"
+            />
+          </div>
+          <a class="hero-bubble" href="/contact/">欢迎聊聊创业和项目</a>
+        </div>
+
+        <div class="space-y-5 text-stone-950 dark:text-stone-50">
+          <div class="hero-heading">
+            <div class="hero-heading-line hero-heading-line-compact">
+              <span>&lt;数字营销/&gt;</span>
+              <span class="hero-divider">|</span>
+              <span class="hero-boxed-accent">创业中</span>
+            </div>
+          </div>
+
+          <div class="hero-hashtag-stack">
+            <p>#A股韭菜 #资本市场 #品牌增长</p>
+            <p>#供应链 #研究方法</p>
+          </div>
+        </div>
+
+        <p class="hero-summary max-w-4xl">
+          我是王睿航，西南财经大学在读，也在创业中。现在主要把研究设计和商业理解放在一起，用更清晰的结构去回答复杂问题，并把结论做成能真正落地的东西。
+        </p>
+
+        <div class="flex flex-wrap gap-3">
+          <a class="filled-action" href="/projects/">
+            {t(lang, 'common.viewProjects')}
+          </a>
+          <a class="outline-action" href="/contact/">
+            联系我
+          </a>
+        </div>
+      </div>
+
+      <aside class="editorial-card-strong p-7 lg:sticky lg:top-28">
+        <p class="section-eyebrow">个人信息</p>
+        <div class="mt-4 space-y-5">
+          <div>
+            <p class="text-sm uppercase tracking-[0.18em] text-stone-500 dark:text-stone-400">姓名</p>
+            <p class="mt-2 text-2xl font-semibold text-stone-950 dark:text-white">{SITE.name}</p>
+          </div>
+          <div>
+            <p class="text-sm uppercase tracking-[0.18em] text-stone-500 dark:text-stone-400">当前方向</p>
+            <p class="mt-2 text-base leading-7 text-stone-700 dark:text-stone-300">
+              把金融问题、业务判断和数据表达放在同一个叙事框架里。
+            </p>
+          </div>
+          <div>
+            <p class="text-sm uppercase tracking-[0.18em] text-stone-500 dark:text-stone-400">所在地</p>
+            <p class="mt-2 text-base font-medium text-stone-900 dark:text-stone-100">成都 / 中国</p>
+          </div>
+          <div class="soft-divider pt-5">
+            <ContactIcons
+              linkedinUrl={SITE.social.linkedin}
+              email={SITE.email}
+              phone={SITE.phone}
+            />
+          </div>
+          <a class="inline-flex text-sm font-semibold text-stone-900 transition-colors hover:text-stone-600 dark:text-white dark:hover:text-stone-300" href={`mailto:${SITE.email}`}>
+            {SITE.email}
+          </a>
+        </div>
+      </aside>
+    </section>
+
+    <PhotoRibbon items={photoItems} />
+
+    <div class="soft-divider"></div>
+
+    <section class="space-y-8 lg:grid lg:grid-cols-12 lg:gap-8 lg:space-y-0">
+      <div class="space-y-6 lg:col-span-8">
+        <div class="space-y-3">
+          <p class="section-eyebrow">写作与动态</p>
+          <p class="max-w-2xl text-base leading-7 text-stone-600 dark:text-stone-400">
+            记录最近的项目思考、学习路径和实践中的方法拆解。
+          </p>
+        </div>
+        <LatestUpdates title="最新动态" posts={posts} lang={lang} />
+      </div>
+      <div class="flex flex-col gap-6 lg:col-span-4">
+        <InternshipCard title="实习经历" lang={lang} />
+      </div>
+    </section>
+  </section>
+</BaseLayout>

@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../data/site';
+import { t, type Lang } from '../../i18n/utils';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return posts.map((post) => ({
+    params: { slug: post.slug },
+    props: { post }
+  }));
+}
+
+const lang: Lang = 'zh';
+const { post } = Astro.props;
+const { Content } = await post.render();
+const { title, description, pubDate, tags } = post.data;
+const formattedDate = new Date(pubDate).toLocaleDateString('zh-CN', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric'
+});
+---
+
+<BaseLayout lang={lang} title={`${title} | ${SITE.name}`} description={description}>
+  <article class="mx-auto max-w-3xl space-y-6">
+    <a class="text-sm font-medium text-primary hover:text-blue-500" href="/blog/">{t(lang, 'common.backToBlog')}</a>
+    <header class="space-y-3">
+      <h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white md:text-4xl">{title}</h1>
+      <div class="flex flex-wrap items-center gap-3 text-xs text-gray-500 dark:text-gray-400">
+        <time datetime={pubDate.toISOString()}>{formattedDate}</time>
+        <span aria-hidden="true">|</span>
+        <div class="flex flex-wrap gap-2">
+          {tags.map((tag) => (
+            <span class="rounded-full bg-gray-100 px-2 py-1 dark:bg-white/10">{tag}</span>
+          ))}
+        </div>
+      </div>
+    </header>
+    <div class="content-prose">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>

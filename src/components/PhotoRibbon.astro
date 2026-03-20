@@ -1,0 +1,34 @@
+---
+interface PhotoItem {
+  src: string;
+  alt: string;
+  rotate: string;
+  offset: string;
+  position?: string;
+}
+
+interface Props {
+  items: PhotoItem[];
+}
+
+const { items } = Astro.props;
+---
+
+<section class="photo-ribbon-shell" aria-label="Photo showcase">
+  <div class="photo-ribbon-track">
+    {items.map((item, index) => (
+      <figure
+        class="photo-ribbon-card"
+        style={`--photo-rotate:${item.rotate};--photo-offset:${item.offset};--photo-position:${item.position ?? 'center'};`}
+      >
+        <img
+          src={item.src}
+          alt={item.alt}
+          class="photo-ribbon-image"
+          loading={index < 2 ? 'eager' : 'lazy'}
+          decoding="async"
+        />
+      </figure>
+    ))}
+  </div>
+</section>

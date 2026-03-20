@@ -1,0 +1,27 @@
+---
+import { internshipsEn, internshipsZh } from '../data/resume';
+import type { Lang } from '../i18n/utils';
+
+interface Props {
+  title: string;
+  lang: Lang;
+}
+
+const { title, lang } = Astro.props;
+const internships = lang === 'en' ? internshipsEn : internshipsZh;
+---
+
+<section class="editorial-card">
+  <p class="section-eyebrow">Experience</p>
+  <h2 class="mt-3 text-2xl font-semibold text-stone-900 dark:text-white">{title}</h2>
+  <div class="mt-5 space-y-6">
+    {internships.map((internship) => (
+      <div class="border-t border-stone-900/10 pt-4 first:border-t-0 first:pt-0 dark:border-white/10">
+        <p class="font-semibold leading-7 text-stone-900 dark:text-stone-100">
+          {internship.company} | {internship.role} | {internship.location} | {internship.period}
+        </p>
+        <p class="mt-2 text-sm leading-7 text-stone-600 dark:text-stone-400">{internship.summary}</p>
+      </div>
+    ))}
+  </div>
+</section>

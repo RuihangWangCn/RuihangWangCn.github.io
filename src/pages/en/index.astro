@@ -1,0 +1,141 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContactIcons from '../../components/ContactIcons.astro';
+import InternshipCard from '../../components/InternshipCard.astro';
+import LatestUpdates from '../../components/LatestUpdates.astro';
+import PhotoRibbon from '../../components/PhotoRibbon.astro';
+import { SITE } from '../../data/site';
+import { homePhotos } from '../../data/homePhotos';
+import { ui } from '../../i18n/ui';
+import { t, type Lang } from '../../i18n/utils';
+import { getCollection } from 'astro:content';
+
+const lang: Lang = 'en';
+const copy = ui[lang];
+const posts = (await getCollection('blog_en'))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 4);
+const photoItems = homePhotos.map((item) => ({
+  ...item,
+  alt: item.alt.en
+}));
+---
+
+<BaseLayout lang={lang} title={copy.site.title} description={copy.site.description}>
+  <section class="w-full space-y-16">
+    <section class="grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-start">
+      <div class="space-y-8">
+        <p class="hero-kicker">Personal Website / Finance, Research, Data</p>
+        <div class="hero-top-row">
+          <div
+            class="hero-avatar-placeholder"
+            style="overflow:hidden;padding:6px;border-radius:30px;background:rgba(255,255,255,0.72);"
+          >
+            <img
+              src="/photos/avatar.png"
+              alt="Portrait illustration of Ruihang Wang"
+              loading="eager"
+              decoding="async"
+              style="display:block;width:100%;height:100%;object-fit:contain;border-radius:24px;background:white;"
+            />
+          </div>
+          <a class="hero-bubble" href="/en/contact/">Open to projects and startup conversations</a>
+        </div>
+        <div class="hero-heading space-y-2 text-stone-950 dark:text-stone-50">
+          <div class="hero-heading-line">
+            <span>&lt;AI Explorer/&gt;,</span>
+          </div>
+          <div class="hero-heading-line">
+            <span>Data analysis,</span>
+          </div>
+          <div class="hero-heading-line">
+            <span>Digital marketing</span>
+          </div>
+        </div>
+
+        <p class="hero-summary max-w-4xl">
+          I am Ruihang, an undergraduate at Southwestern University of Finance and Economics. I combine research design, data analysis, and business context to turn complex questions into clear, practical outputs.
+        </p>
+
+        <div class="flex flex-wrap gap-3">
+          <a class="filled-action" href="/en/projects/">
+            {t(lang, 'common.viewProjects')}
+          </a>
+          <a class="outline-action" href="/en/contact/">
+            Contact
+          </a>
+        </div>
+
+        <div class="chip-row">
+          {copy.home.tags.map((tag) => (
+            <span class="outline-chip">{tag.replace('#', '')}</span>
+          ))}
+        </div>
+
+        <div class="fact-list pt-2">
+          <div class="fact-item">
+            <p class="fact-label">Focus</p>
+            <p class="fact-value">Capital markets, supply chain, research methods</p>
+          </div>
+          <div class="fact-item">
+            <p class="fact-label">Method</p>
+            <p class="fact-value">Research design / Data analysis / Visualization</p>
+          </div>
+          <div class="fact-item">
+            <p class="fact-label">Status</p>
+            <p class="fact-value">SWUFE undergraduate, open to internships and collaborations</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="editorial-card-strong p-7 lg:sticky lg:top-28">
+        <p class="section-eyebrow">Intro</p>
+        <div class="mt-4 space-y-5">
+          <div>
+            <p class="text-sm uppercase tracking-[0.18em] text-stone-500 dark:text-stone-400">Name</p>
+            <p class="mt-2 text-2xl font-semibold text-stone-950 dark:text-white">{SITE.name}</p>
+          </div>
+          <div>
+            <p class="text-sm uppercase tracking-[0.18em] text-stone-500 dark:text-stone-400">Current Direction</p>
+            <p class="mt-2 text-base leading-7 text-stone-700 dark:text-stone-300">
+              Translating financial questions into clear narratives backed by data.
+            </p>
+          </div>
+          <div>
+            <p class="text-sm uppercase tracking-[0.18em] text-stone-500 dark:text-stone-400">Based In</p>
+            <p class="mt-2 text-base font-medium text-stone-900 dark:text-stone-100">Chengdu / China</p>
+          </div>
+          <div class="soft-divider pt-5">
+            <ContactIcons
+              linkedinUrl={SITE.social.linkedin}
+              email={SITE.email}
+              phone={SITE.phone}
+            />
+          </div>
+          <a class="inline-flex text-sm font-semibold text-stone-900 transition-colors hover:text-stone-600 dark:text-white dark:hover:text-stone-300" href={`mailto:${SITE.email}`}>
+            {SITE.email}
+          </a>
+        </div>
+      </aside>
+    </section>
+
+    <PhotoRibbon items={photoItems} />
+
+    <div class="soft-divider"></div>
+
+    <section class="space-y-8 lg:grid lg:grid-cols-12 lg:gap-8 lg:space-y-0">
+      <div class="space-y-6 lg:col-span-8">
+        <div class="space-y-3">
+          <p class="section-eyebrow">Writing & Updates</p>
+          <p class="max-w-2xl text-base leading-7 text-stone-600 dark:text-stone-400">
+            Notes on projects, learning systems, and the way I break down practical questions.
+          </p>
+        </div>
+        <LatestUpdates title="Latest Updates" posts={posts} lang={lang} />
+      </div>
+      <div class="flex flex-col gap-6 lg:col-span-4">
+        <InternshipCard title="Internship" lang={lang} />
+      </div>
+    </section>
+  </section>
+</BaseLayout>

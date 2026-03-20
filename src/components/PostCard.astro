@@ -1,0 +1,42 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { withLangPath, type Lang } from '../i18n/utils';
+
+interface Props {
+  post: CollectionEntry<'blog' | 'blog_en'>;
+  lang?: Lang;
+}
+
+const { post, lang = 'zh' } = Astro.props;
+const { title, description, pubDate, tags, cover } = post.data;
+const formattedDate = new Date(pubDate).toLocaleDateString(lang === 'en' ? 'en-US' : 'zh-CN', {
+  year: 'numeric',
+  month: 'short',
+  day: 'numeric'
+});
+const postHref = withLangPath(lang, `/blog/${post.slug}/`);
+const coverSrc = cover?.src ?? '/covers/market-monitor.svg';
+const coverTint = cover?.tint ?? '#dce3ef';
+const coverForeground = cover?.foreground ?? '#101828';
+const cardStyle = `--post-image:url(${coverSrc});--post-image-bg:${coverTint};--post-image-fg:${coverForeground};`;
+---
+
+<article class="post-card group" style={cardStyle}>
+  <a class="block h-full" href={postHref}>
+    <div class="post-card-media">
+      <img class="post-card-image" src={coverSrc} alt="" loading="lazy" />
+    </div>
+    <div class="post-card-body">
+      <div class="post-card-copy">
+        <time class="post-card-date" datetime={pubDate.toISOString()}>{formattedDate}</time>
+        <h3 class="post-card-title">{title}</h3>
+        <p class="post-card-description">{description}</p>
+      </div>
+      <div class="post-card-meta">
+        {tags.map((tag) => (
+          <span class="post-card-tag">{tag}</span>
+        ))}
+      </div>
+    </div>
+  </a>
+</article>

@@ -1,0 +1,1759 @@
+<!-- Home - Light Mode (Desktop) -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home - Ruihang Wang</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#195de6",
+              "background-light": "#f6f6f8",
+              "background-dark": "#111621",
+              "surface-dark": "#1c2230",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+            boxShadow: {
+                'glow': '0 0 20px -5px rgba(25, 93, 230, 0.3)',
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        /* Hide scrollbar for clean UI while keeping functionality */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display antialiased selection:bg-primary selection:text-white min-h-screen">
+<!-- Wrapper -->
+<div class="relative flex flex-col w-full min-h-screen overflow-x-hidden">
+<!-- Sticky Navbar: Frosted Glass Effect -->
+<header class="sticky top-0 z-50 w-full backdrop-blur-xl bg-white/70 dark:bg-[#111621]/80 border-b border-slate-200 dark:border-white/5 transition-all duration-300">
+<div class="flex items-center justify-between px-5 h-16 max-w-lg mx-auto w-full">
+<!-- Logo -->
+<div class="w-12">
+<h2 class="text-lg font-bold leading-tight tracking-tight">RW</h2>
+</div>
+<!-- Hamburger Menu -->
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col gap-10 pb-16 max-w-lg mx-auto w-full">
+<!-- Hero Section -->
+<section class="flex flex-col items-center px-6 pt-10 text-center">
+<!-- Avatar with glow -->
+<div class="relative mb-6 group">
+<div class="absolute inset-0 bg-primary/30 rounded-2xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-500"></div>
+<div class="relative w-32 h-32 bg-center bg-no-repeat bg-cover rounded-2xl shadow-2xl border border-white/10" data-alt="Portrait of Ruihang Wang in a studio setting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuANdTKPnNllfWwsAgZ29vnylqHeDDNcp-Xs3Bdcs55DGLV3GmJ5gUFfSJ2kbD2VDS0wavh3sKSNL6CFeG48Fw0J9e5hKOmlLPWjKsZaWvGDd08JcFNXPZ0FBOofp8qi29mRGXJFkzQSlubtq5lRCecQmJXJNgBQcd8pxqquGbEihfqLf-lUDW3Grw1-LFqnnEM5W-6mbE0ZYZt-QBdGi5I328EC865HauzfBtXzzSBKPCLYyLXrvkx91D0FMKOcZZj2l7Y3MU_7CK8");'>
+</div>
+</div>
+<!-- Text Content -->
+<div class="flex flex-col items-center justify-center gap-2 mb-8">
+<h1 class="text-3xl font-extrabold leading-tight tracking-tight text-slate-900 dark:text-white">
+                        Hi, I’m Ruihang Wang
+                    </h1>
+<p class="text-slate-500 dark:text-[#9da6b8] text-base font-normal leading-relaxed max-w-[280px]">
+                        Building digital experiences &amp; studying Computer Science.
+                    </p>
+</div>
+<!-- CTA Button -->
+<button class="flex items-center justify-center w-full max-w-[200px] h-12 gap-2 px-6 bg-primary hover:bg-blue-600 text-white text-base font-semibold rounded-xl shadow-glow transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+<span>Contact Me</span>
+</button>
+</section>
+<!-- Quick Facts (Carousel) -->
+<section class="flex flex-col gap-4">
+<div class="px-6 flex items-center justify-between">
+<h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Quick Facts</h2>
+<!-- Visual indicator for scroll -->
+<span class="material-symbols-outlined text-slate-400 text-sm animate-pulse">arrow_right_alt</span>
+</div>
+<!-- Horizontal Scroll Container -->
+<div class="flex overflow-x-auto no-scrollbar gap-4 px-6 pb-2 snap-x snap-mandatory">
+<!-- Card 1 -->
+<div class="snap-center shrink-0 w-40 p-4 rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 shadow-sm flex flex-col gap-3 min-w-[150px]">
+<div class="w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center text-blue-500">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-sm font-semibold leading-tight">3rd Year CS</p>
+<p class="text-slate-500 dark:text-[#9da6b8] text-xs font-normal mt-0.5">University of Tech</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="snap-center shrink-0 w-40 p-4 rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 shadow-sm flex flex-col gap-3 min-w-[150px]">
+<div class="w-10 h-10 rounded-full bg-orange-500/10 flex items-center justify-center text-orange-500">
+<span class="material-symbols-outlined">work_history</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-sm font-semibold leading-tight">Prev. Intern</p>
+<p class="text-slate-500 dark:text-[#9da6b8] text-xs font-normal mt-0.5">TechCorp Inc.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="snap-center shrink-0 w-40 p-4 rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 shadow-sm flex flex-col gap-3 min-w-[150px]">
+<div class="w-10 h-10 rounded-full bg-emerald-500/10 flex items-center justify-center text-emerald-500">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-sm font-semibold leading-tight">Based in NYC</p>
+<p class="text-slate-500 dark:text-[#9da6b8] text-xs font-normal mt-0.5">United States</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Projects (Vertical Stack) -->
+<section class="flex flex-col px-6 gap-4">
+<h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Featured Projects</h2>
+<div class="flex flex-col gap-5">
+<!-- Project Card 1 -->
+<div class="group flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 shadow-sm hover:shadow-md transition-all duration-300">
+<!-- Image Area -->
+<div class="relative w-full aspect-[2/1] bg-center bg-cover bg-no-repeat overflow-hidden" data-alt="Screenshot of a finance tracking mobile application interface" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAwGCUqUrQhb20UfElvYf22PaD5W_BFYnjCl7ORdkHKpybxYcs3N8O-FmZjM6otqmkOigc0xLpg4xeVWZ5E2i69wH8FeyJn4Kx4eR6oek_lfMpVF2rXPM8ZBmDugfiJe6MiRbzvFh93zECoBjWnFKv4L2lDcsqMNBIiqWDGFXLWU9HryJ1y4f21loiJycRNQYhnN3ZeIQyxcOK59tVgDyqwxxv3C15vg6s9fVrOWp4kr5a4AEmZ18ZN0S98RUXchx7F1Btx_zUNXLs");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-60"></div>
+<div class="absolute bottom-3 left-3 px-2 py-1 bg-black/40 backdrop-blur-md rounded border border-white/10 text-[10px] font-bold text-white uppercase tracking-wider">
+                                SwiftUI
+                             </div>
+</div>
+<!-- Content Area -->
+<div class="p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white">Project Alpha</h3>
+<button class="text-primary hover:text-blue-400 transition-colors">
+<span class="material-symbols-outlined text-[20px]">arrow_outward</span>
+</button>
+</div>
+<p class="text-sm text-slate-500 dark:text-[#9da6b8] leading-relaxed">
+                                A finance tracker app aimed at helping students visualize their spending habits.
+                            </p>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="group flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 shadow-sm hover:shadow-md transition-all duration-300">
+<div class="relative w-full aspect-[2/1] bg-center bg-cover bg-no-repeat overflow-hidden" data-alt="Abstract colorful dashboard visualization" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBcd3N13FQNolM9Ow9tWbUWyani1hKnm-6g4VksQv4D9KbZX-2T-OlKwAlQ1pPYrPs_NjBZDZUa_Ji7PnK9ootFhYF85quqkpw_PJTzL42lg4Jg_xMKT698nLFA0cgv4RXzc_tQ800AosjVaqx6Otqduzl1QYgvpXuepAxAikLfz--Tb3vaP_MYL3ZfotBT-uAhtu0msHbJbgVa9tVcuu0HkuFRBg7eR1ew1APzDhKv_cfKTZYcrvCr7KFBklCS95-SeIthCSu7Pqw");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-60"></div>
+<div class="absolute bottom-3 left-3 px-2 py-1 bg-black/40 backdrop-blur-md rounded border border-white/10 text-[10px] font-bold text-white uppercase tracking-wider">
+                                React
+                             </div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white">Personal Dashboard</h3>
+<button class="text-primary hover:text-blue-400 transition-colors">
+<span class="material-symbols-outlined text-[20px]">arrow_outward</span>
+</button>
+</div>
+<p class="text-sm text-slate-500 dark:text-[#9da6b8] leading-relaxed">
+                                A modular productivity dashboard with calendar integration and todo lists.
+                            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Latest Writing (List View) -->
+<section class="flex flex-col px-6 gap-4">
+<h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">Latest Writing</h2>
+<div class="flex flex-col rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 overflow-hidden">
+<!-- Item 1 -->
+<a class="flex items-center justify-between p-4 border-b border-slate-100 dark:border-white/5 hover:bg-slate-50 dark:hover:bg-white/5 transition-colors group" href="#">
+<div class="flex flex-col gap-1">
+<span class="text-sm font-semibold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Reflecting on 2023</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">Dec 12, 2023</span>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-primary text-[20px]">chevron_right</span>
+</a>
+<!-- Item 2 -->
+<a class="flex items-center justify-between p-4 hover:bg-slate-50 dark:hover:bg-white/5 transition-colors group" href="#">
+<div class="flex flex-col gap-1">
+<span class="text-sm font-semibold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Why I chose Swift</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">Nov 04, 2023</span>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-primary text-[20px]">chevron_right</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-200 dark:border-white/5 bg-white dark:bg-[#111621] py-8">
+<div class="flex flex-col items-center justify-center gap-6">
+<div class="flex items-center gap-8">
+<a class="text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">code</span>
+</a>
+<a class="text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">alternate_email</span>
+</a>
+<a class="text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">link</span>
+</a>
+</div>
+<p class="text-xs font-medium text-slate-400 dark:text-slate-600">
+                    © 2024 Ruihang Wang. All rights reserved.
+                </p>
+</div>
+</footer>
+</div>
+</body></html>
+
+<!-- Home - Dark Mode (Desktop) -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home - Dark Mode</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#195de6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#050505", /* Adjusted for "true near-black" request */
+                        "surface-dark": "#121214", /* Slightly lighter for cards */
+                        "border-dark": "rgba(255, 255, 255, 0.1)",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark text-white font-display antialiased min-h-screen selection:bg-primary selection:text-white">
+<!-- Sticky Navbar with Glassmorphism -->
+<nav class="fixed top-0 inset-x-0 z-50 flex items-center justify-between px-6 py-4 bg-background-dark/80 backdrop-blur-xl border-b border-white/5 transition-all duration-300">
+<a class="text-xl font-bold tracking-tight text-white group" href="#">
+<span class="bg-clip-text text-transparent bg-gradient-to-r from-white to-zinc-400 group-hover:to-white transition-all">JD</span>
+</a>
+<button class="flex items-center justify-center p-2 -mr-2 text-zinc-300 hover:text-white transition-colors rounded-full hover:bg-white/5 active:scale-95">
+<span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+</button>
+</nav>
+<!-- Main Content Area -->
+<main class="flex flex-col w-full px-5 pt-28 pb-12 gap-10 mx-auto max-w-md md:max-w-2xl">
+<!-- Hero Section -->
+<section class="flex flex-col items-center gap-5 text-center animate-fade-in-up">
+<div class="relative group cursor-pointer">
+<div class="absolute -inset-0.5 rounded-full bg-gradient-to-b from-white/20 to-transparent opacity-50 blur-sm group-hover:opacity-75 transition duration-500"></div>
+<div class="relative h-28 w-28 rounded-full overflow-hidden border-2 border-surface-dark ring-2 ring-white/10 shadow-xl">
+<img alt="Portrait of a young man smiling in a casual setting" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZmT8JnENB5hnkxcDljrgdgSrp7gYTkYNsWP_UkB2kszqhg9Fwhzzf09tFwvIn0oycXGqxgQXLveiRCr9loCP1fCzi6eNBO9HiINcEk3zQquKgIXTgJ3u5BQ4KqRlwit1CMrbDeFz6JdH_SCKLA2sXD4LQ9zSKIdwlaAz51oMp675HrZSJ3FSX5oLds4Sai-IYOX8CAxf9iTQPb7NdupHiQphiVO85yPVEGkNJn56r9g0ZRzP0LaJ1ck8ELUU3wdWFDmYzZs71O8k"/>
+</div>
+</div>
+<div class="space-y-2">
+<h1 class="text-3xl font-bold tracking-tight text-white">John Doe</h1>
+<p class="text-zinc-400 text-base font-medium leading-relaxed">
+                    CS Major at Stanford <br/>
+<span class="text-zinc-500 text-sm font-normal">Building digital experiences</span>
+</p>
+</div>
+<!-- Social/Contact Dock -->
+<div class="flex items-center gap-3 mt-1">
+<a aria-label="Email" class="h-10 w-10 flex items-center justify-center rounded-full bg-surface-dark border border-border-dark text-zinc-400 hover:text-white hover:bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-size: 20px;">mail</span>
+</a>
+<a aria-label="GitHub" class="h-10 w-10 flex items-center justify-center rounded-full bg-surface-dark border border-border-dark text-zinc-400 hover:text-white hover:bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-size: 20px;">code</span>
+</a>
+<a aria-label="LinkedIn" class="h-10 w-10 flex items-center justify-center rounded-full bg-surface-dark border border-border-dark text-zinc-400 hover:text-white hover:bg-white/5 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-size: 20px;">work</span>
+</a>
+</div>
+</section>
+<!-- Featured Project -->
+<section class="flex flex-col gap-4">
+<div class="flex items-center justify-between px-1">
+<h3 class="text-xs font-bold uppercase tracking-widest text-zinc-500">Featured Project</h3>
+<a class="text-xs font-medium text-primary hover:text-primary/80 transition-colors" href="#">View All</a>
+</div>
+<article class="group relative flex flex-col overflow-hidden rounded-3xl bg-surface-dark border border-border-dark shadow-2xl shadow-black/50 transition-transform active:scale-[0.99]">
+<div class="aspect-video w-full overflow-hidden bg-zinc-900 relative">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dark via-transparent to-transparent opacity-60 z-10"></div>
+<img alt="Abstract digital network visualization with blue glowing nodes" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Abstract digital network visualization with blue glowing nodes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjWhNgoiI8vCBWyYPSC4u5nRhNkdnnnlylZDqIO8dGeAKJ4NqiumRE3oqgkS-tfnh9dhXoP43bFfWuJd2kA-yRKqLiy_VxTt3FJmejSOlxWlr0zFOWaJa02fsXeMGXUvO-rp-4yNuhdgR-c5EZ5mOLncX6UpF2-RmS5LSab4deWeacyZ3kjQ99uF0sGxA3pvWLL0ODph-86xA6kMUbNZFRlzJpRLtQ7CE275YpGElSXRcF76Owsf3XZKIj7roR58jvvEffCtZMmHU"/>
+</div>
+<div class="relative z-20 -mt-10 flex flex-col gap-3 p-5 pt-0">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center rounded-full bg-primary/10 px-2 py-0.5 text-xs font-medium text-primary ring-1 ring-inset ring-primary/20">iOS App</span>
+</div>
+<h2 class="text-xl font-bold leading-tight text-white">EcoTrack Capstone</h2>
+<p class="text-sm leading-relaxed text-zinc-400 line-clamp-2">A sustainability tracking application designed to help students monitor their carbon footprint on campus.</p>
+</div>
+<button class="mt-2 w-full flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition-all hover:bg-primary/90 active:scale-[0.98]">
+<span>View Case Study</span>
+<span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+</button>
+</div>
+</article>
+</section>
+<!-- Overview Grid -->
+<section class="grid grid-cols-2 gap-4">
+<!-- GPA Card -->
+<div class="flex flex-col justify-between rounded-3xl bg-surface-dark border border-border-dark p-5 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-5 opacity-20 group-hover:opacity-30 transition-opacity">
+<span class="material-symbols-outlined text-4xl text-zinc-500">school</span>
+</div>
+<div class="flex flex-col gap-1 z-10">
+<span class="text-xs font-medium uppercase tracking-wider text-zinc-500">GPA</span>
+<span class="text-3xl font-bold text-white tracking-tight">3.9</span>
+</div>
+<div class="mt-8">
+<p class="text-xs text-zinc-400">Computer Science<br/>Class of 2025</p>
+</div>
+</div>
+<!-- Resume Card -->
+<a class="flex flex-col justify-between rounded-3xl bg-surface-dark border border-border-dark p-5 relative overflow-hidden group hover:bg-white/5 transition-colors" href="#">
+<div class="absolute top-0 right-0 p-5 opacity-20 group-hover:opacity-30 transition-opacity">
+<span class="material-symbols-outlined text-4xl text-zinc-500">description</span>
+</div>
+<div class="flex flex-col gap-1 z-10">
+<span class="text-xs font-medium uppercase tracking-wider text-zinc-500">Resume</span>
+<span class="text-base font-bold text-white tracking-tight">Download CV</span>
+</div>
+<div class="mt-8 flex items-center gap-1 text-primary text-xs font-bold">
+<span>PDF</span>
+<span class="material-symbols-outlined" style="font-size: 14px;">download</span>
+</div>
+</a>
+</section>
+<!-- Writing / Blog List -->
+<section class="flex flex-col gap-4">
+<h3 class="px-1 text-xs font-bold uppercase tracking-widest text-zinc-500">Latest Writing</h3>
+<div class="flex flex-col overflow-hidden rounded-3xl bg-surface-dark border border-border-dark divide-y divide-white/5">
+<a class="group flex items-center justify-between gap-4 p-5 transition-colors hover:bg-white/5" href="#">
+<div class="flex flex-col gap-1">
+<h4 class="text-base font-semibold text-white group-hover:text-primary transition-colors">Design Systems 101</h4>
+<span class="text-xs text-zinc-500">Oct 24 • 4 min read</span>
+</div>
+<span class="material-symbols-outlined text-zinc-600 group-hover:text-white transition-colors" style="font-size: 20px;">chevron_right</span>
+</a>
+<a class="group flex items-center justify-between gap-4 p-5 transition-colors hover:bg-white/5" href="#">
+<div class="flex flex-col gap-1">
+<h4 class="text-base font-semibold text-white group-hover:text-primary transition-colors">SwiftUI Animation Guide</h4>
+<span class="text-xs text-zinc-500">Sep 12 • 8 min read</span>
+</div>
+<span class="material-symbols-outlined text-zinc-600 group-hover:text-white transition-colors" style="font-size: 20px;">chevron_right</span>
+</a>
+<a class="group flex items-center justify-between gap-4 p-5 transition-colors hover:bg-white/5" href="#">
+<div class="flex flex-col gap-1">
+<h4 class="text-base font-semibold text-white group-hover:text-primary transition-colors">Internship Key Takeaways</h4>
+<span class="text-xs text-zinc-500">Aug 05 • 5 min read</span>
+</div>
+<span class="material-symbols-outlined text-zinc-600 group-hover:text-white transition-colors" style="font-size: 20px;">chevron_right</span>
+</a>
+</div>
+</section>
+<!-- Simple Footer -->
+<footer class="mt-8 flex flex-col items-center gap-6 py-8 border-t border-white/5">
+<div class="text-center">
+<p class="text-xs text-zinc-600">© 2024 John Doe. All rights reserved.</p>
+<p class="text-[10px] text-zinc-700 mt-2">Designed with minimalist principles.</p>
+</div>
+</footer>
+</main>
+</body></html>
+
+<!-- Projects Gallery (Desktop) -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Projects Gallery</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#195de6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "surface-dark": "#1a1f2b",
+                        "border-dark": "#2d3342"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Apple-like scrollbar hiding */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-white font-display antialiased min-h-screen flex flex-col transition-colors duration-200">
+<!-- Sticky Header -->
+<header class="sticky top-0 z-50 w-full backdrop-blur-md bg-white/70 dark:bg-[#111621]/80 border-b border-gray-200 dark:border-border-dark transition-all duration-300">
+<div class="max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-14">
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center p-2 -ml-2 text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors rounded-full hover:bg-gray-100 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h1 class="text-base font-semibold text-gray-900 dark:text-white">Projects</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors rounded-full hover:bg-gray-100 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow w-full max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<!-- Large Page Title -->
+<div class="mb-8 animate-fade-in-up">
+<h1 class="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 dark:text-white mb-2">Projects</h1>
+<p class="text-gray-500 dark:text-gray-400 text-lg font-medium">A collection of my recent work in finance, data, and engineering.</p>
+</div>
+<!-- Search and Filter Section -->
+<div class="flex flex-col md:flex-row gap-4 mb-8 items-start md:items-center justify-between">
+<!-- Search Bar -->
+<div class="relative w-full md:w-80 group">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-gray-400 group-focus-within:text-primary transition-colors text-[20px]">search</span>
+</div>
+<input class="block w-full pl-10 pr-3 py-2.5 border-none rounded-xl bg-white dark:bg-surface-dark text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/50 shadow-sm ring-1 ring-gray-200 dark:ring-border-dark transition-all text-sm font-medium" placeholder="Search projects..." type="text"/>
+</div>
+<!-- Filter Chips (Horizontal Scroll on Mobile) -->
+<div class="w-full md:w-auto overflow-x-auto no-scrollbar pb-1 md:pb-0">
+<div class="flex space-x-2">
+<button class="px-4 py-2 rounded-full bg-gray-900 dark:bg-white text-white dark:text-gray-900 text-sm font-medium shadow-sm transition-transform active:scale-95 whitespace-nowrap">
+                        All
+                    </button>
+<button class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark text-gray-600 dark:text-gray-300 border border-gray-200 dark:border-border-dark hover:bg-gray-50 dark:hover:bg-gray-800 hover:border-gray-300 dark:hover:border-gray-600 text-sm font-medium transition-all active:scale-95 whitespace-nowrap">
+                        Finance
+                    </button>
+<button class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark text-gray-600 dark:text-gray-300 border border-gray-200 dark:border-border-dark hover:bg-gray-50 dark:hover:bg-gray-800 hover:border-gray-300 dark:hover:border-gray-600 text-sm font-medium transition-all active:scale-95 whitespace-nowrap">
+                        Data
+                    </button>
+<button class="px-4 py-2 rounded-full bg-white dark:bg-surface-dark text-gray-600 dark:text-gray-300 border border-gray-200 dark:border-border-dark hover:bg-gray-50 dark:hover:bg-gray-800 hover:border-gray-300 dark:hover:border-gray-600 text-sm font-medium transition-all active:scale-95 whitespace-nowrap">
+                        Engineering
+                    </button>
+</div>
+</div>
+</div>
+<!-- Projects Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<article class="flex flex-col h-full bg-white dark:bg-surface-dark rounded-2xl border border-gray-200 dark:border-border-dark overflow-hidden hover:border-gray-300 dark:hover:border-gray-600 transition-colors group">
+<div class="relative h-48 w-full bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transform group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="Stock market candlestick chart on a dark monitor" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDrrevxRj7UUqAvgBJNuQwrdh426l1sfZpg9-1bE7qOnIKa-peV8HBteaLccDTNvRvcCbZAW4Vj4WgNJwWbsKVtyxm9V3Jd0UDLPZy1zt2oa-KyK31ke0pydfbVVZE6-Tne1j_1V74tUswMl5ATcUu13NtXonQ-jxmBbnZd_gsAuqDCNMKESyKmJMYtwS05a4WVQb2S_W8M8PS_JUG07HwQ78lsWa0wA20vPN-ldnXXYeIei1eU32E2IgnwDMeJUHYcanm-qMBhs40');"></div>
+<div class="absolute top-3 right-3">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-black/40 backdrop-blur-sm text-white border border-white/10">
+                            2023
+                        </span>
+</div>
+</div>
+<div class="flex flex-col flex-grow p-5">
+<div class="flex gap-2 mb-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300">Finance</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-yellow-50 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-300">Python</span>
+</div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 leading-tight">Algorithmic Trading Bot</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
+                        A secure, automated trading system analyzing market volatility to execute trades based on custom signals.
+                    </p>
+<div class="pt-4 border-t border-gray-100 dark:border-border-dark mt-auto">
+<div class="grid grid-cols-2 gap-4 text-xs">
+<div>
+<p class="text-gray-400 dark:text-gray-500 font-medium mb-1 uppercase tracking-wider text-[10px]">Methods</p>
+<p class="text-gray-700 dark:text-gray-300 font-medium">Time-series Analysis</p>
+</div>
+<div>
+<p class="text-gray-400 dark:text-gray-500 font-medium mb-1 uppercase tracking-wider text-[10px]">Outcome</p>
+<p class="text-green-600 dark:text-green-400 font-bold">+12% ROI</p>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="flex flex-col h-full bg-white dark:bg-surface-dark rounded-2xl border border-gray-200 dark:border-border-dark overflow-hidden hover:border-gray-300 dark:hover:border-gray-600 transition-colors group">
+<div class="relative h-48 w-full bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transform group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="Abstract geometric data visualization network" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDjtgShVGL42cnbbhUXoY-VUvLkhwu7mj511qYqPLX5DlKtLzSYAg-9UGdU7Gmx-BBbsY0WAlaHF4WVmI7XiApcpEEz0XnGHQVYZPv-snAJINn7xL3OZcN-Mmu1hiJ0BRnvJ7j4qEKe9OS0L3S3Zx5fZEP_5ILQpN9t5KfYxB2LRIQnjQ0bNx8Be0jk5Z0B23p3yK4smejI8nx2xVcLGm3XdQihYKopAuaWa7SR9WdvFp2eSmm8cxvRhM_YTZfQ6ee4iUwUc0Y5meo');"></div>
+<div class="absolute top-3 right-3">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-black/40 backdrop-blur-sm text-white border border-white/10">
+                            2023
+                        </span>
+</div>
+</div>
+<div class="flex flex-col flex-grow p-5">
+<div class="flex gap-2 mb-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-purple-50 dark:bg-purple-900/30 text-purple-700 dark:text-purple-300">Data</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300">SQL</span>
+</div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 leading-tight">Student Housing API</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
+                        RESTful API designed to aggregate real-time housing data for campus students, simplifying the search process.
+                    </p>
+<div class="pt-4 border-t border-gray-100 dark:border-border-dark mt-auto">
+<div class="grid grid-cols-2 gap-4 text-xs">
+<div>
+<p class="text-gray-400 dark:text-gray-500 font-medium mb-1 uppercase tracking-wider text-[10px]">Methods</p>
+<p class="text-gray-700 dark:text-gray-300 font-medium">PostgreSQL / Express</p>
+</div>
+<div>
+<p class="text-gray-400 dark:text-gray-500 font-medium mb-1 uppercase tracking-wider text-[10px]">Outcome</p>
+<p class="text-primary font-bold">500+ Daily Users</p>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="flex flex-col h-full bg-white dark:bg-surface-dark rounded-2xl border border-gray-200 dark:border-border-dark overflow-hidden hover:border-gray-300 dark:hover:border-gray-600 transition-colors group">
+<div class="relative h-48 w-full bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transform group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="Close up of electronic circuit board with neon lights" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBkWd4WANk_tHzvnSmk7F4dmzxsoFyNWRt2THIrAQHl9E_U92ZPfBpGc5vDb8TtT7fk9qf5zd2tSPjyUsnQpAlyy0qRZXvvKcH1PSqemCU-lno0raSxseNZXK_x3IMlBBLiT0Mx4dpOB1z1PUyQoa7IbpGNp0H2o-U-B7SSG4E8vE58j5NK8CcuCzcn4DIuZFltSqrbA3x42Mg1vTmScYU4NeCLNvMZTvQJ1W7wtqVGU0bgkAZvTT6XWRoNFGLpXfYfDshVLixZ8aE');"></div>
+<div class="absolute top-3 right-3">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-black/40 backdrop-blur-sm text-white border border-white/10">
+                            2022
+                        </span>
+</div>
+</div>
+<div class="flex flex-col flex-grow p-5">
+<div class="flex gap-2 mb-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-red-50 dark:bg-red-900/30 text-red-700 dark:text-red-300">Engineering</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300">C++</span>
+</div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 leading-tight">IoT Smart Sensor</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
+                        Embedded system for monitoring environmental data in greenhouses, transmitting readings via low-energy Bluetooth.
+                    </p>
+<div class="pt-4 border-t border-gray-100 dark:border-border-dark mt-auto">
+<div class="grid grid-cols-2 gap-4 text-xs">
+<div>
+<p class="text-gray-400 dark:text-gray-500 font-medium mb-1 uppercase tracking-wider text-[10px]">Methods</p>
+<p class="text-gray-700 dark:text-gray-300 font-medium">Embedded C / BLE</p>
+</div>
+<div>
+<p class="text-gray-400 dark:text-gray-500 font-medium mb-1 uppercase tracking-wider text-[10px]">Outcome</p>
+<p class="text-primary font-bold">Patented Design</p>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="flex flex-col h-full bg-white dark:bg-surface-dark rounded-2xl border border-gray-200 dark:border-border-dark overflow-hidden hover:border-gray-300 dark:hover:border-gray-600 transition-colors group">
+<div class="relative h-48 w-full bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transform group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="Colorful data dashboard analytics screen" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAl0__yzyvqx_WKyLY-2665zOCoLmxxluTwduPdx7OoQ6Yg0MCwFfFpXVAv5skuF863lPN4A-AJw89MTsZQbR9H6pR64U4XOOn1grxzlc5DpEK31YQbwJrzD7IQxdTqJ16CNGzyUj5NqX-zvggvkAmUKm1B9IOPpCNsXc8gxlJGwuivYNCYVY-0FZKZkMLKFVFHlW62S3OqQR6r9ADVCljhaUFqyUox8xFfBXqAIuxQ2OdgykSvd5uAVy5coYDKILCGhqEr7Ghcci4');"></div>
+<div class="absolute top-3 right-3">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-black/40 backdrop-blur-sm text-white border border-white/10">
+                            2022
+                        </span>
+</div>
+</div>
+<div class="flex flex-col flex-grow p-5">
+<div class="flex gap-2 mb-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300">Finance</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-teal-50 dark:bg-teal-900/30 text-teal-700 dark:text-teal-300">React</span>
+</div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 leading-tight">Personal Budget Tracker</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
+                        A web application helping students manage monthly expenses with visual breakdowns and savings goals.
+                    </p>
+<div class="pt-4 border-t border-gray-100 dark:border-border-dark mt-auto">
+<div class="grid grid-cols-2 gap-4 text-xs">
+<div>
+<p class="text-gray-400 dark:text-gray-500 font-medium mb-1 uppercase tracking-wider text-[10px]">Methods</p>
+<p class="text-gray-700 dark:text-gray-300 font-medium">React Hooks / D3.js</p>
+</div>
+<div>
+<p class="text-gray-400 dark:text-gray-500 font-medium mb-1 uppercase tracking-wider text-[10px]">Outcome</p>
+<p class="text-primary font-bold">Open Source Star</p>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="flex flex-col h-full bg-white dark:bg-surface-dark rounded-2xl border border-gray-200 dark:border-border-dark overflow-hidden hover:border-gray-300 dark:hover:border-gray-600 transition-colors group">
+<div class="relative h-48 w-full bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transform group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="Microchip processor on a blue technical background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCX_eafIuk66018JvREVU-udmM9sZskz5McRFyfdq0IMf28vkUAp5HWOrPZusp3cWr0ohlkfZ7KYJYl1t3P8f3DnhEyM4tGwdowCXeWPgVcg0miAVSNzHgAAZPN877KShSFJ-oiiUInpu01KKMdOy2HKCHk0BGBTM1QjIhT-d2vES4KLKQLB8F4m7PfPfKvcTb1i4luDGaSN4efEGpx2tHQfzXR0Sa6uRr-VmehC-dx65j5scvcFTTr-Zj_29L_UvMp6LVUlfwUwcA');"></div>
+<div class="absolute top-3 right-3">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-black/40 backdrop-blur-sm text-white border border-white/10">
+                            2021
+                        </span>
+</div>
+</div>
+<div class="flex flex-col flex-grow p-5">
+<div class="flex gap-2 mb-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-red-50 dark:bg-red-900/30 text-red-700 dark:text-red-300">Engineering</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300">Verilog</span>
+</div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 leading-tight">CPU Datapath Sim</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
+                        Simulation of a 5-stage pipelined CPU datapath, demonstrating hazard detection and forwarding units.
+                    </p>
+<div class="pt-4 border-t border-gray-100 dark:border-border-dark mt-auto">
+<div class="grid grid-cols-2 gap-4 text-xs">
+<div>
+<p class="text-gray-400 dark:text-gray-500 font-medium mb-1 uppercase tracking-wider text-[10px]">Methods</p>
+<p class="text-gray-700 dark:text-gray-300 font-medium">FPGA Synthesis</p>
+</div>
+<div>
+<p class="text-gray-400 dark:text-gray-500 font-medium mb-1 uppercase tracking-wider text-[10px]">Outcome</p>
+<p class="text-primary font-bold">Class Distinction</p>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 6 -->
+<article class="flex flex-col h-full bg-white dark:bg-surface-dark rounded-2xl border border-gray-200 dark:border-border-dark overflow-hidden hover:border-gray-300 dark:hover:border-gray-600 transition-colors group">
+<div class="relative h-48 w-full bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transform group-hover:scale-105 transition-transform duration-500 ease-out" data-alt="Code syntax on a dark computer screen" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBLqhVd6G4LeDBpVDluwv_mdyxdYrEz1wgbVF_W34K3vpumqg2_L2MXEWFDJKonXIWADqgJ3TIf-jqtxHsHEXlMth8uliGbY_AHPDW9A0qournFyEP57vrrbO4ostc8ztGMHhkwnM5y7NPnxWHoyW7ss0z4bW9er9jSbvAzWcUsUgIwzrExnu1pD8faom11grRTPLPDUmZP768QAnLP7aC-hlfnYl1_efDE37pmQ7oy-ITC45w1HVTGgBhsoeX68LmQaShVtLJ807o');"></div>
+<div class="absolute top-3 right-3">
+<span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-black/40 backdrop-blur-sm text-white border border-white/10">
+                            2021
+                        </span>
+</div>
+</div>
+<div class="flex flex-col flex-grow p-5">
+<div class="flex gap-2 mb-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-purple-50 dark:bg-purple-900/30 text-purple-700 dark:text-purple-300">Data</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-yellow-50 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-300">Python</span>
+</div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 leading-tight">Image Classifier</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6 flex-grow">
+                        Convolutional Neural Network (CNN) trained to identify plant diseases from smartphone photos.
+                    </p>
+<div class="pt-4 border-t border-gray-100 dark:border-border-dark mt-auto">
+<div class="grid grid-cols-2 gap-4 text-xs">
+<div>
+<p class="text-gray-400 dark:text-gray-500 font-medium mb-1 uppercase tracking-wider text-[10px]">Methods</p>
+<p class="text-gray-700 dark:text-gray-300 font-medium">TensorFlow / Keras</p>
+</div>
+<div>
+<p class="text-gray-400 dark:text-gray-500 font-medium mb-1 uppercase tracking-wider text-[10px]">Outcome</p>
+<p class="text-green-600 dark:text-green-400 font-bold">94% Accuracy</p>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Bottom Tab Bar (Mobile/Tablet Only) - Hidden on desktop typically, but kept for strict responsiveness as requested -->
+<div class="sticky bottom-0 z-50 w-full bg-white/90 dark:bg-[#111621]/90 backdrop-blur-lg border-t border-gray-200 dark:border-border-dark md:hidden">
+<div class="flex justify-around items-center h-16">
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="text-[10px] font-medium mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-primary" href="#">
+<span class="material-symbols-outlined text-[24px] filled">folder_open</span>
+<span class="text-[10px] font-medium mt-1">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="text-[10px] font-medium mt-1">About</span>
+</a>
+</div>
+</div>
+</body></html>
+
+<!-- Blog Overview (Desktop) -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Blog Overview</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#195de6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "surface-dark": "#1c1f26",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white min-h-screen flex flex-col antialiased selection:bg-primary/30 selection:text-primary">
+<!-- Header / Navigation -->
+<header class="sticky top-0 z-50 w-full backdrop-blur-md bg-background-light/80 dark:bg-background-dark/80 border-b border-gray-200 dark:border-gray-800 transition-colors">
+<div class="max-w-xl mx-auto px-4 h-14 flex items-center justify-between">
+<h1 class="text-lg font-bold tracking-tight">Writing</h1>
+<nav class="flex items-center gap-4">
+<button class="p-2 -mr-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-[24px]">search</span>
+</button>
+<button class="p-2 -mr-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</nav>
+</div>
+</header>
+<main class="flex-1 w-full max-w-xl mx-auto p-4 flex flex-col gap-8 pb-12">
+<!-- Featured Post Section -->
+<section>
+<div class="flex items-center justify-between mb-3 px-1">
+<span class="text-xs font-semibold uppercase tracking-wider text-primary">Featured</span>
+</div>
+<div class="group relative flex flex-col bg-white dark:bg-surface-dark rounded-xl shadow-sm dark:shadow-none overflow-hidden transition-all hover:shadow-md dark:hover:bg-[#252932]">
+<!-- Featured Image -->
+<div class="w-full h-48 sm:h-64 bg-gray-200 dark:bg-gray-800 overflow-hidden relative">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist desk setup with laptop and coffee" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAC5H87e9BgEKeBRCEt-5NdSkDXYSt9Lu1GOXn6-3gSUL3a17nJJi4jnlItcM3wkzLpm9XvL_vizDrtsJUhj5wjSp79dfXWZei8uLfIJKAcg6ycHUmDERe8EgWdSJnOq9RF1N8RnB_lZU9-zMIP-afCZwNhLFsYXoPlQFHskFpnjqHldG0aXJeg2IaPW4qniVRZZI9MJAMXUxgp1lK96AaCDdtOgnuzgPmSOipdm11aDkm0QplYySB64102DwYw_8aLYltpW5sQuZU');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-60"></div>
+</div>
+<!-- Content -->
+<div class="p-5 flex flex-col gap-3">
+<div class="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
+<span>SwiftUI</span>
+<span>•</span>
+<span>Nov 12, 2023</span>
+</div>
+<h2 class="text-xl sm:text-2xl font-bold leading-tight tracking-tight text-gray-900 dark:text-white">
+                        How I Built My First Swift App
+                    </h2>
+<p class="text-sm sm:text-base text-gray-600 dark:text-gray-400 leading-relaxed line-clamp-3">
+                        A deep dive into the challenges of learning SwiftUI and the minimalist philosophy behind the code structure. I explore state management, view composition, and the joy of declarative UI.
+                    </p>
+<div class="pt-2">
+<button class="inline-flex items-center text-sm font-medium text-primary hover:text-blue-400 transition-colors gap-1 group/btn">
+                            Read Story
+                            <span class="material-symbols-outlined text-[18px] transition-transform group-hover/btn:translate-x-1">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Recent Posts List -->
+<section>
+<h3 class="text-lg font-bold mb-4 px-1 text-gray-900 dark:text-white">Recent Posts</h3>
+<div class="flex flex-col">
+<!-- List Item 1 -->
+<article class="group relative flex flex-col gap-1 py-4 border-b border-gray-200 dark:border-gray-800 last:border-0 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors rounded-lg px-2 -mx-2 cursor-pointer">
+<div class="flex justify-between items-baseline gap-4">
+<h4 class="text-base font-semibold text-gray-900 dark:text-white group-hover:text-primary transition-colors">The Future of AI in Design</h4>
+<time class="shrink-0 text-xs font-medium text-gray-400 dark:text-gray-500 tabular-nums">Nov 02</time>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400 line-clamp-2 leading-relaxed">
+                        Exploring generative UI patterns and how they might shape the next decade of user interfaces. Is the pixel-perfect era ending?
+                    </p>
+</article>
+<!-- List Item 2 -->
+<article class="group relative flex flex-col gap-1 py-4 border-b border-gray-200 dark:border-gray-800 last:border-0 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors rounded-lg px-2 -mx-2 cursor-pointer">
+<div class="flex justify-between items-baseline gap-4">
+<h4 class="text-base font-semibold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Internship Retrospective</h4>
+<time class="shrink-0 text-xs font-medium text-gray-400 dark:text-gray-500 tabular-nums">Oct 15</time>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400 line-clamp-2 leading-relaxed">
+                        What I learned during my summer working at a major tech company. From coffee runs to pushing production code on day three.
+                    </p>
+</article>
+<!-- List Item 3 -->
+<article class="group relative flex flex-col gap-1 py-4 border-b border-gray-200 dark:border-gray-800 last:border-0 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors rounded-lg px-2 -mx-2 cursor-pointer">
+<div class="flex justify-between items-baseline gap-4">
+<h4 class="text-base font-semibold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Minimalism in Code</h4>
+<time class="shrink-0 text-xs font-medium text-gray-400 dark:text-gray-500 tabular-nums">Sep 28</time>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400 line-clamp-2 leading-relaxed">
+                        Why writing less code is often harder than writing more. A look at refactoring strategies and the beauty of simplicity.
+                    </p>
+</article>
+<!-- List Item 4 -->
+<article class="group relative flex flex-col gap-1 py-4 border-b border-gray-200 dark:border-gray-800 last:border-0 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors rounded-lg px-2 -mx-2 cursor-pointer">
+<div class="flex justify-between items-baseline gap-4">
+<h4 class="text-base font-semibold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Understanding Color Theory</h4>
+<time class="shrink-0 text-xs font-medium text-gray-400 dark:text-gray-500 tabular-nums">Sep 10</time>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400 line-clamp-2 leading-relaxed">
+                        Breaking down HSL vs RGB and how to build accessible color palettes for modern web applications.
+                    </p>
+</article>
+</div>
+</section>
+<!-- Pagination -->
+<div class="flex justify-center pt-4">
+<button class="px-6 py-2.5 rounded-full text-sm font-medium text-gray-600 dark:text-gray-300 bg-gray-100 dark:bg-surface-dark hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors">
+                Load older posts
+            </button>
+</div>
+</main>
+</body></html>
+
+<!-- Contact (Desktop) -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#195de6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1C2028",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+        
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased transition-colors duration-200">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-hidden">
+<!-- Top Navigation -->
+<div class="sticky top-0 z-50 flex items-center justify-between bg-background-light/80 dark:bg-background-dark/80 px-4 py-3 backdrop-blur-md border-b border-gray-200 dark:border-gray-800/50">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full text-gray-900 dark:text-white active:bg-gray-200 dark:active:bg-gray-800 transition-colors cursor-pointer">
+<span class="material-symbols-outlined" style="font-size: 20px;">arrow_back_ios_new</span>
+</div>
+<h2 class="text-gray-900 dark:text-white text-base font-semibold tracking-wide">Contact</h2>
+<div class="size-10"></div> <!-- Spacer for centering -->
+</div>
+<main class="flex-1 overflow-y-auto pb-10">
+<!-- Hero Header -->
+<div class="px-5 pt-8 pb-6">
+<h1 class="text-gray-900 dark:text-white text-[34px] font-bold leading-[1.1] tracking-tight">
+                    Let's work<br/>
+<span class="text-gray-400 dark:text-gray-500">together.</span>
+</h1>
+<p class="mt-3 text-gray-500 dark:text-gray-400 text-[15px] font-normal leading-relaxed max-w-sm">
+                    Have a project in mind? Feel free to reach out for collaborations or just a friendly hello.
+                </p>
+</div>
+<!-- Contact Cards (Stacked for mobile) -->
+<div class="px-5 space-y-3 mb-10">
+<!-- Email Card -->
+<a class="group flex items-center justify-between rounded-2xl bg-surface-light dark:bg-surface-dark p-4 shadow-sm border border-gray-200/50 dark:border-gray-800 active:scale-[0.98] transition-all duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="flex size-10 items-center justify-center rounded-full bg-blue-50 dark:bg-blue-900/20 text-primary">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-gray-900 dark:text-white text-sm font-semibold">Email</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs">hello@student.com</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-gray-400 group-hover:text-primary transition-colors text-sm">arrow_outward</span>
+</a>
+<!-- LinkedIn Card -->
+<a class="group flex items-center justify-between rounded-2xl bg-surface-light dark:bg-surface-dark p-4 shadow-sm border border-gray-200/50 dark:border-gray-800 active:scale-[0.98] transition-all duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="flex size-10 items-center justify-center rounded-full bg-blue-50 dark:bg-blue-900/20 text-primary">
+<span class="material-symbols-outlined">business_center</span>
+</div>
+<div>
+<p class="text-gray-900 dark:text-white text-sm font-semibold">LinkedIn</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs">Connect professionally</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-gray-400 group-hover:text-primary transition-colors text-sm">arrow_outward</span>
+</a>
+<!-- GitHub Card -->
+<a class="group flex items-center justify-between rounded-2xl bg-surface-light dark:bg-surface-dark p-4 shadow-sm border border-gray-200/50 dark:border-gray-800 active:scale-[0.98] transition-all duration-200" href="#">
+<div class="flex items-center gap-4">
+<div class="flex size-10 items-center justify-center rounded-full bg-blue-50 dark:bg-blue-900/20 text-primary">
+<span class="material-symbols-outlined">code</span>
+</div>
+<div>
+<p class="text-gray-900 dark:text-white text-sm font-semibold">GitHub</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs">View my code</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-gray-400 group-hover:text-primary transition-colors text-sm">arrow_outward</span>
+</a>
+</div>
+<!-- Contact Form -->
+<div class="px-5 mb-12">
+<div class="mb-6 flex items-center gap-2">
+<span class="h-px flex-1 bg-gray-200 dark:bg-gray-800"></span>
+<span class="text-xs uppercase tracking-widest text-gray-400 dark:text-gray-600 font-semibold">Or send a message</span>
+<span class="h-px flex-1 bg-gray-200 dark:bg-gray-800"></span>
+</div>
+<form class="space-y-5">
+<div class="group relative">
+<input class="peer block w-full appearance-none rounded-xl border border-gray-300 dark:border-gray-700 bg-transparent px-4 pb-3 pt-3 text-sm text-gray-900 dark:text-white focus:border-primary focus:outline-none focus:ring-0" id="name" name="name" placeholder=" " type="text"/>
+<label class="absolute left-4 top-3 z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:text-primary dark:text-gray-400 peer-focus:dark:text-primary bg-background-light dark:bg-background-dark px-1" for="name">
+                            Name
+                        </label>
+</div>
+<div class="group relative">
+<input class="peer block w-full appearance-none rounded-xl border border-gray-300 dark:border-gray-700 bg-transparent px-4 pb-3 pt-3 text-sm text-gray-900 dark:text-white focus:border-primary focus:outline-none focus:ring-0" id="email" name="email" placeholder=" " type="email"/>
+<label class="absolute left-4 top-3 z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:text-primary dark:text-gray-400 peer-focus:dark:text-primary bg-background-light dark:bg-background-dark px-1" for="email">
+                            Email
+                        </label>
+</div>
+<div class="group relative">
+<textarea class="peer block w-full appearance-none rounded-xl border border-gray-300 dark:border-gray-700 bg-transparent px-4 pb-3 pt-3 text-sm text-gray-900 dark:text-white focus:border-primary focus:outline-none focus:ring-0 resize-none" id="message" name="message" placeholder=" " rows="4"></textarea>
+<label class="absolute left-4 top-3 z-10 origin-[0] -translate-y-6 scale-75 transform text-sm text-gray-500 duration-300 peer-placeholder-shown:translate-y-0 peer-placeholder-shown:scale-100 peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:text-primary dark:text-gray-400 peer-focus:dark:text-primary bg-background-light dark:bg-background-dark px-1" for="message">
+                            Message
+                        </label>
+</div>
+<button class="group relative flex w-full items-center justify-center overflow-hidden rounded-full bg-primary px-6 py-4 font-medium text-white shadow-lg shadow-primary/30 transition-all hover:bg-blue-600 active:scale-[0.98]" type="button">
+<span class="relative z-10 mr-2">Send Message</span>
+<span class="material-symbols-outlined relative z-10 text-[18px] transition-transform group-hover:translate-x-1">send</span>
+</button>
+</form>
+</div>
+<!-- FAQ Accordion -->
+<div class="px-5">
+<h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-500">FAQ</h3>
+<div class="space-y-3">
+<details class="group rounded-2xl bg-surface-light dark:bg-surface-dark border border-gray-200/50 dark:border-gray-800 overflow-hidden [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex cursor-pointer items-center justify-between p-4 text-sm font-medium text-gray-900 dark:text-white">
+<span>Are you available for freelance?</span>
+<span class="material-symbols-outlined text-gray-400 transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-4 pb-4 text-sm leading-relaxed text-gray-500 dark:text-gray-400 border-t border-gray-100 dark:border-gray-800/50 pt-3">
+                            Yes, I am currently taking on small to medium-sized projects. Feel free to send me a message with your requirements.
+                        </div>
+</details>
+<details class="group rounded-2xl bg-surface-light dark:bg-surface-dark border border-gray-200/50 dark:border-gray-800 overflow-hidden [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex cursor-pointer items-center justify-between p-4 text-sm font-medium text-gray-900 dark:text-white">
+<span>What is your tech stack?</span>
+<span class="material-symbols-outlined text-gray-400 transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-4 pb-4 text-sm leading-relaxed text-gray-500 dark:text-gray-400 border-t border-gray-100 dark:border-gray-800/50 pt-3">
+                            I primarily work with React, Tailwind CSS, and Node.js. I'm also exploring mobile development with React Native and Swift.
+                        </div>
+</details>
+<details class="group rounded-2xl bg-surface-light dark:bg-surface-dark border border-gray-200/50 dark:border-gray-800 overflow-hidden [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex cursor-pointer items-center justify-between p-4 text-sm font-medium text-gray-900 dark:text-white">
+<span>Where are you based?</span>
+<span class="material-symbols-outlined text-gray-400 transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-4 pb-4 text-sm leading-relaxed text-gray-500 dark:text-gray-400 border-t border-gray-100 dark:border-gray-800/50 pt-3">
+                            I'm currently based in San Francisco, CA, but I'm open to remote opportunities worldwide.
+                        </div>
+</details>
+</div>
+</div>
+<!-- Footer -->
+<div class="mt-12 text-center pb-6">
+<p class="text-xs text-gray-400 dark:text-gray-600">© 2024 Portfolio. All rights reserved.</p>
+</div>
+</main>
+</div>
+</body></html>
+
+<!-- Home (Mobile) -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home (Mobile)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#195de6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1c1c1e",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding for cleaner mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-gray-900 dark:text-white transition-colors duration-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Sticky Navbar -->
+<header class="sticky top-0 z-50 w-full backdrop-blur-xl bg-background-light/80 dark:bg-background-dark/80 border-b border-gray-200/50 dark:border-gray-800/50 transition-colors">
+<div class="flex items-center justify-between px-4 h-14">
+<a class="text-lg font-bold tracking-tight" href="#">Alex.Design</a>
+<button aria-label="Menu" class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="flex flex-col items-center px-6 pt-12 pb-10 gap-8 text-center">
+<div class="flex flex-col gap-4 max-w-md animate-fade-in-up">
+<h1 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight bg-gradient-to-br from-gray-900 via-gray-700 to-gray-500 dark:from-white dark:via-gray-200 dark:to-gray-500 bg-clip-text text-transparent">
+                    Designing the future of AI.
+                </h1>
+<div class="relative w-32 h-32 mx-auto mt-4 ring-4 ring-surface-light dark:ring-surface-dark rounded-full shadow-2xl">
+<img alt="Portrait of a young smiling man with glasses" class="w-full h-full object-cover rounded-full" data-alt="Portrait of a student smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz2PgrYmyyYKeKvr_Nk0zbl1KGsitagJPX_zevY9_UShuIYGTQHHzotLRxHIN94kmS9pcE7hKHcdmT3-oHgnzRGVSV1t68Zfs2evnwhi_Ynuxkp4nkebfUiq6xzTihrqDYTfPbA524rgl12q_Ngu8ecu6kIZeB5I4jCJedoGP3ESpUsiEgLj46plWwBH_98vSRlahtLMVSJlYoRG65pXP3Ecgpf2LArvWN3Lr1r8NTr0HNnoIjEgtJuPNVE2GbYvp-3ZcWaheO6aM"/>
+<div class="absolute bottom-1 right-1 bg-green-500 w-5 h-5 rounded-full border-4 border-background-light dark:border-background-dark"></div>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-lg leading-relaxed mt-2">
+                    Hi, I'm Alex. <br/>
+                    Computer Science Student at Stanford.
+                </p>
+<div class="mt-4">
+<button class="bg-primary hover:bg-blue-600 text-white font-medium py-3 px-8 rounded-full shadow-lg shadow-blue-500/30 transition-all active:scale-95">
+                        Contact Me
+                    </button>
+</div>
+</div>
+</section>
+<!-- Quick Facts -->
+<section class="px-4 py-6 w-full max-w-md mx-auto">
+<h3 class="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-4 px-2">Quick Facts</h3>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
+<!-- Fact 1 -->
+<div class="flex items-center gap-4 p-4 border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-center rounded-lg bg-blue-500/10 text-blue-500 shrink-0 size-10">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="flex flex-col">
+<span class="text-sm text-gray-500 dark:text-gray-400 font-medium">Location</span>
+<p class="text-base font-semibold leading-none mt-1">San Francisco, CA</p>
+</div>
+</div>
+<!-- Fact 2 -->
+<div class="flex items-center gap-4 p-4 border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-center rounded-lg bg-purple-500/10 text-purple-500 shrink-0 size-10">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div class="flex flex-col">
+<span class="text-sm text-gray-500 dark:text-gray-400 font-medium">Education</span>
+<p class="text-base font-semibold leading-none mt-1">Stanford '25</p>
+</div>
+</div>
+<!-- Fact 3 -->
+<div class="flex items-center gap-4 p-4">
+<div class="flex items-center justify-center rounded-lg bg-emerald-500/10 text-emerald-500 shrink-0 size-10">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<div class="flex flex-col">
+<span class="text-sm text-gray-500 dark:text-gray-400 font-medium">Focus</span>
+<p class="text-base font-semibold leading-none mt-1">Full-Stack AI</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Selected Work -->
+<section class="px-4 py-6 w-full max-w-md mx-auto">
+<div class="flex items-center justify-between mb-4 px-2">
+<h3 class="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider">Selected Work</h3>
+<a class="text-primary text-sm font-medium hover:opacity-80" href="#">View All</a>
+</div>
+<div class="flex flex-col gap-6">
+<!-- Project Card 1 -->
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 transition-transform active:scale-[0.99]">
+<div class="h-48 w-full bg-gray-200 dark:bg-gray-800 overflow-hidden relative">
+<img alt="Abstract colorful interface elements on dark background" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Mobile app interface design showing task lists" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdAikq5Aw4OF7u0Lxq2RUOdt6uXkPoDUsW1s3jiNdcfCAogVZ8bVBpgF9wLW2_qILOkByAGnoQr6OEvgGaqzVyKfgzLDWpJUubmadR-Nh7E7c6nqGPLs-Oo7mURrd3z0lDBag00mJcGAFY7_iUA8rnwKecAIiCj0fTpSWrQ0Pf8rsO12dFSnj01EfpXRHJC9U1CllvMSnrutFkJogYg4aHwWb8Xtiz4rqCgcn0uK9VTP9saK3YuqfpVFhKN1zXKkLJ_gdqJeGEGYo"/>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<h4 class="text-lg font-bold">Task Master App</h4>
+<span class="material-symbols-outlined text-gray-400 -rotate-45 text-sm">arrow_forward</span>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-4 line-clamp-2">
+                            An AI-powered productivity tool that automatically prioritizes your daily workflow based on deadlines.
+                        </p>
+<div class="flex gap-2 flex-wrap">
+<span class="px-2 py-1 rounded bg-blue-500/10 text-blue-600 dark:text-blue-400 text-xs font-semibold">SwiftUI</span>
+<span class="px-2 py-1 rounded bg-green-500/10 text-green-600 dark:text-green-400 text-xs font-semibold">CoreML</span>
+</div>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="group bg-surface-light dark:bg-surface-dark rounded-2xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 transition-transform active:scale-[0.99]">
+<div class="h-48 w-full bg-gray-200 dark:bg-gray-800 overflow-hidden relative">
+<img alt="Data visualization dashboard charts" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Dashboard showing data analytics graphs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAywZTL3mMLATzYr_WiFKpAL9acOImIbuaS4U36iW5lFQ1LQ08q-6_AJQcdoHfX6SBNM5sc6heCdA8CKdfVurSEAFxYa9-y15zVXvmvDVpNbI2e28kM9IIsUvfhXQe5_ZvZUHUybU3d71jxL9XekhC1zp-vMi__8Gw5SIKETyYaVLJf2nf6xRZEKz5OTbW8ZcHfXGKzLbwu3Io6lEvwp3T9dhY1ICAIhtpiNZpLMLH_zA1v0KKr_SvvhntOS4c4sBxDtw7GC3f23Qs"/>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<h4 class="text-lg font-bold">Data Viz Library</h4>
+<span class="material-symbols-outlined text-gray-400 -rotate-45 text-sm">arrow_forward</span>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-4 line-clamp-2">
+                            Open source lightweight charting library for React Native applications with smooth animations.
+                        </p>
+<div class="flex gap-2 flex-wrap">
+<span class="px-2 py-1 rounded bg-yellow-500/10 text-yellow-600 dark:text-yellow-400 text-xs font-semibold">TypeScript</span>
+<span class="px-2 py-1 rounded bg-purple-500/10 text-purple-600 dark:text-purple-400 text-xs font-semibold">D3.js</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Blog / Thoughts -->
+<section class="px-4 py-6 w-full max-w-md mx-auto mb-12">
+<h3 class="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-4 px-2">Latest Thoughts</h3>
+<div class="flex flex-col gap-4">
+<a class="block group" href="#">
+<div class="flex flex-col p-4 rounded-xl bg-surface-light dark:bg-surface-dark hover:bg-gray-50 dark:hover:bg-gray-800/50 border border-gray-100 dark:border-gray-800 transition-colors">
+<span class="text-xs font-medium text-primary mb-2">Sept 12, 2023</span>
+<h4 class="text-base font-semibold group-hover:text-primary transition-colors">Why I switched from React Native to Swift</h4>
+<div class="flex items-center gap-1 mt-2 text-xs text-gray-500">
+<span>5 min read</span>
+</div>
+</div>
+</a>
+<a class="block group" href="#">
+<div class="flex flex-col p-4 rounded-xl bg-surface-light dark:bg-surface-dark hover:bg-gray-50 dark:hover:bg-gray-800/50 border border-gray-100 dark:border-gray-800 transition-colors">
+<span class="text-xs font-medium text-primary mb-2">Aug 24, 2023</span>
+<h4 class="text-base font-semibold group-hover:text-primary transition-colors">The beauty of minimalism in code</h4>
+<div class="flex items-center gap-1 mt-2 text-xs text-gray-500">
+<span>3 min read</span>
+</div>
+</div>
+</a>
+</div>
+</section>
+<!-- Footer -->
+<footer class="mt-auto py-8 border-t border-gray-200 dark:border-gray-800 bg-surface-light dark:bg-background-dark">
+<div class="flex flex-col items-center justify-center gap-6">
+<div class="flex gap-6">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Twitter</span>
+<!-- Using Material Symbol as placeholder for social icons since generic symbols are safer -->
+<span class="material-symbols-outlined">flutter_dash</span>
+</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">GitHub</span>
+<span class="material-symbols-outlined">code</span>
+</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">LinkedIn</span>
+<span class="material-symbols-outlined">work</span>
+</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Email</span>
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-600">
+                    © 2023 Alex Design. All rights reserved.
+                </p>
+</div>
+</footer>
+<!-- Bottom Safe Area Spacer for Mobile -->
+<div class="h-6 w-full bg-surface-light dark:bg-background-dark"></div>
+</div>
+</body></html>
+
+<!-- Design System Spec -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Design System Spec</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#195de6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0f0f12",
+                        "surface-dark": "#1e1e24",
+                        "surface-light": "#ffffff",
+                        "border-dark": "#2c2c30",
+                        "border-light": "#e5e5e5",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.375rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for horizontal scrolling elements to keep it clean */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white transition-colors duration-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden pb-10">
+<!-- Header -->
+<header class="sticky top-0 z-10 flex items-center justify-between border-b border-border-light dark:border-border-dark bg-surface-light/80 dark:bg-surface-dark/80 backdrop-blur-md px-4 py-3">
+<div class="flex items-center gap-3">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 active:scale-95 transition-all text-slate-900 dark:text-white">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<h1 class="text-sm font-semibold leading-tight tracking-tight">Design System</h1>
+<span class="text-xs text-slate-500 dark:text-slate-400">v1.0 • Personal Portfolio</span>
+</div>
+</div>
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 active:scale-95 transition-all text-primary">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex flex-col gap-8 p-4">
+<!-- Hero/Intro -->
+<section>
+<h2 class="text-3xl font-bold tracking-tight mb-2">System Spec</h2>
+<p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed">
+                    A collection of tokens, typography, and components for the personal portfolio website.
+                </p>
+</section>
+<!-- Color Tokens -->
+<section class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h3 class="text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-500">Color Tokens</h3>
+<span class="text-xs bg-primary/20 text-primary px-2 py-0.5 rounded-full font-medium">3 Defined</span>
+</div>
+<div class="grid grid-cols-1 gap-3">
+<!-- Primary Blue -->
+<div class="flex items-center gap-4 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-3 shadow-sm">
+<div class="size-12 rounded-full shadow-inner bg-primary shrink-0"></div>
+<div class="flex flex-col flex-1">
+<span class="font-semibold text-sm">Primary Blue</span>
+<span class="text-xs font-mono text-slate-500">#195de6</span>
+</div>
+<div class="text-xs text-slate-400 px-2 py-1 bg-black/5 dark:bg-white/5 rounded">Action</div>
+</div>
+<!-- Surface Dark -->
+<div class="flex items-center gap-4 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-3 shadow-sm">
+<div class="size-12 rounded-full shadow-inner border border-white/10 bg-surface-dark shrink-0"></div>
+<div class="flex flex-col flex-1">
+<span class="font-semibold text-sm">Surface Dark</span>
+<span class="text-xs font-mono text-slate-500">#1e1e24</span>
+</div>
+<div class="text-xs text-slate-400 px-2 py-1 bg-black/5 dark:bg-white/5 rounded">Base</div>
+</div>
+<!-- Text White -->
+<div class="flex items-center gap-4 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-3 shadow-sm">
+<div class="size-12 rounded-full shadow-inner border border-slate-200 dark:border-white/10 bg-white shrink-0"></div>
+<div class="flex flex-col flex-1">
+<span class="font-semibold text-sm">Text White</span>
+<span class="text-xs font-mono text-slate-500">#ffffff</span>
+</div>
+<div class="text-xs text-slate-400 px-2 py-1 bg-black/5 dark:bg-white/5 rounded">Content</div>
+</div>
+</div>
+</section>
+<!-- Typography Scale -->
+<section class="flex flex-col gap-4">
+<h3 class="text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-500">Typography</h3>
+<div class="flex flex-col rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark overflow-hidden divide-y divide-border-light dark:divide-border-dark">
+<!-- H1 -->
+<div class="p-4 flex flex-col gap-1">
+<span class="text-xs text-slate-400 font-mono mb-1">Display H1 • Inter Bold</span>
+<h1 class="text-3xl font-bold tracking-tight">The quick brown fox</h1>
+<span class="text-xs text-slate-500 mt-1">32px / 1.25 Line Height</span>
+</div>
+<!-- H2 -->
+<div class="p-4 flex flex-col gap-1">
+<span class="text-xs text-slate-400 font-mono mb-1">Heading H2 • Inter Semibold</span>
+<h2 class="text-xl font-semibold tracking-tight">Jumps over the lazy dog</h2>
+<span class="text-xs text-slate-500 mt-1">20px / 1.4 Line Height</span>
+</div>
+<!-- Body -->
+<div class="p-4 flex flex-col gap-1">
+<span class="text-xs text-slate-400 font-mono mb-1">Body Regular • Inter Regular</span>
+<p class="text-base text-slate-700 dark:text-slate-300 leading-relaxed">
+                            Minimalist design prioritizes essential elements to achieve elegance and clarity.
+                        </p>
+<span class="text-xs text-slate-500 mt-1">16px / 1.6 Line Height</span>
+</div>
+</div>
+</section>
+<!-- Components Showcase -->
+<section class="flex flex-col gap-6">
+<h3 class="text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-500">Components</h3>
+<!-- Buttons -->
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2">
+<span class="text-[10px] uppercase text-slate-500 font-semibold tracking-wider">Primary</span>
+<button class="w-full bg-primary hover:bg-blue-600 text-white font-medium py-3 px-6 rounded-full shadow-lg shadow-primary/20 transition-all active:scale-95 text-sm">
+                            Download
+                        </button>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-[10px] uppercase text-slate-500 font-semibold tracking-wider">Secondary</span>
+<button class="w-full bg-transparent border border-border-light dark:border-border-dark hover:bg-slate-100 dark:hover:bg-white/5 text-slate-900 dark:text-white font-medium py-3 px-6 rounded-full transition-all active:scale-95 text-sm">
+                            Contact Me
+                        </button>
+</div>
+</div>
+<!-- Input Field -->
+<div class="flex flex-col gap-2">
+<span class="text-[10px] uppercase text-slate-500 font-semibold tracking-wider">Input Fields</span>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-slate-400">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</div>
+<input class="w-full bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-slate-900 dark:text-white text-sm rounded-lg focus:ring-primary focus:border-primary block pl-10 p-3 placeholder-slate-400 dark:placeholder-slate-600 outline-none transition-all" placeholder="name@example.com" type="email"/>
+<div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none">
+<div class="size-2 rounded-full bg-green-500"></div>
+</div>
+</div>
+</div>
+<!-- Tags -->
+<div class="flex flex-col gap-2">
+<span class="text-[10px] uppercase text-slate-500 font-semibold tracking-wider">Tags / Pills</span>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium border border-primary/20">
+                            UX Design
+                        </span>
+<span class="px-3 py-1 rounded-full bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-slate-600 dark:text-slate-300 text-xs font-medium">
+                            React
+                        </span>
+<span class="px-3 py-1 rounded-full bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-slate-600 dark:text-slate-300 text-xs font-medium">
+                            SwiftUI
+                        </span>
+<span class="px-3 py-1 rounded-full bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-slate-600 dark:text-slate-300 text-xs font-medium">
+                            Figma
+                        </span>
+</div>
+</div>
+<!-- Card Preview -->
+<div class="flex flex-col gap-2">
+<span class="text-[10px] uppercase text-slate-500 font-semibold tracking-wider">Project Card</span>
+<div class="group relative overflow-hidden rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark transition-all hover:border-primary/50 cursor-pointer">
+<div class="h-32 w-full bg-cover bg-center" data-alt="Abstract dark blue flowing gradient background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCy6GCo4OXGYbkWgCD6jG2ADzTwemvx3Zs34bgnW2EVA2VYwHrQuXqpPzTLB3loFtHDA3NHLiBLBZSwzcZa4ySz5wYtqUnc2C8iRQ249URMHKKnvoWp_bOP0RTgmC5TLYPqp5tHKXY2FqnQF0MsZUSaFQq9qNzPB60c_OMa9w_TyQWPsuxvfPjFyB9ZOadRUpgVHOkcbZk9R5KBwir7ZqNrSduvMrg_OOCSyJQFsODhGWaZOED2Ga9aAGT2orO3tS5BW5CJXfIa2tc');"></div>
+<div class="p-4">
+<div class="flex items-start justify-between">
+<div>
+<h4 class="text-base font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">Portfolio v1</h4>
+<p class="mt-1 text-sm text-slate-500 dark:text-slate-400 line-clamp-2">A comprehensive redesign of my personal brand focusing on minimalism and accessibility.</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">arrow_outward</span>
+</div>
+<div class="mt-4 flex gap-2">
+<div class="size-6 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-[10px]">TS</div>
+<div class="size-6 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-[10px]">R</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Spacing Grid Visualization -->
+<section class="flex flex-col gap-4 pb-8">
+<h3 class="text-xs font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-500">Spacing Rhythm</h3>
+<div class="flex items-end gap-2 h-24 p-4 rounded-xl border border-border-light dark:border-border-dark bg-surface-light/50 dark:bg-surface-dark/50 border-dashed">
+<div class="w-4 bg-primary/40 rounded-sm flex items-center justify-center text-[8px] text-white" style="height: 16px;">4</div>
+<div class="w-4 bg-primary/60 rounded-sm flex items-center justify-center text-[8px] text-white" style="height: 32px;">8</div>
+<div class="w-4 bg-primary/80 rounded-sm flex items-center justify-center text-[8px] text-white" style="height: 64px;">16</div>
+<div class="w-4 bg-primary rounded-sm flex items-center justify-center text-[8px] text-white" style="height: 96px;">24</div>
+<div class="flex-1 flex flex-col justify-end pb-1 pl-4">
+<span class="text-xs text-slate-500 dark:text-slate-400">4pt Base Grid</span>
+<span class="text-[10px] text-slate-400 dark:text-slate-600">Consistent vertical rhythm</span>
+</div>
+</div>
+</section>
+</main>
+</div>
+</body></html>
+
+<!-- Blog Post Detail (Desktop) -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Blog Post Detail</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#195de6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "mono": ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                    typography: (theme) => ({
+                        DEFAULT: {
+                            css: {
+                                color: theme('colors.gray.700'),
+                                a: {
+                                    color: theme('colors.primary'),
+                                    '&:hover': {
+                                        color: theme('colors.blue.700'),
+                                    },
+                                },
+                            },
+                        },
+                    }),
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for code blocks */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .glass-nav {
+            background: rgba(246, 246, 248, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        html.dark .glass-nav {
+            background: rgba(17, 22, 33, 0.85);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col font-display antialiased transition-colors duration-300">
+<!-- Sticky Top Navigation -->
+<div class="sticky top-0 z-50 glass-nav transition-all duration-300">
+<div class="flex items-center justify-between px-4 h-14">
+<!-- Back Button -->
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-gray-900 dark:text-white">
+<span class="material-symbols-outlined" style="font-size: 20px;">arrow_back_ios_new</span>
+</button>
+<!-- Spacer / Optional Fading Title -->
+<div class="flex-1"></div>
+<!-- Share Button -->
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-primary">
+<span class="material-symbols-outlined" style="font-size: 22px;">ios_share</span>
+</button>
+</div>
+<!-- Reading Progress Bar -->
+<div class="w-full h-[2px] bg-gray-200 dark:bg-gray-800 absolute bottom-0 left-0">
+<div class="h-full bg-primary transition-all duration-300 ease-out" style="width: 35%;"></div>
+</div>
+</div>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-[700px] mx-auto px-5 py-6 flex flex-col gap-6">
+<!-- Tags -->
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300">
+                Design System
+            </span>
+<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-gray-100 text-gray-800 dark:bg-gray-800 dark:text-gray-300">
+                iOS
+            </span>
+</div>
+<!-- Headline -->
+<h1 class="text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900 dark:text-white leading-[1.15]">
+            Designing specifically for the iPhone 15
+        </h1>
+<!-- Metadata -->
+<div class="flex items-center gap-3 text-sm text-gray-500 dark:text-gray-400 border-b border-gray-200 dark:border-gray-800 pb-6">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-gradient-to-br from-primary to-purple-500 overflow-hidden">
+<img alt="Portrait of the author" class="w-full h-full object-cover" data-alt="Small circular portrait of the author" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6NTZD_Q_wFTm-_laIAbQgxb8ZRQE71gcu1oOIzmnSlHjkXELSCgnbsQbS1Sn6obuKNrCeigsFoYERqBL72jH-Ah24lUh7ZlYHgSL7anAqm0F0HuYh-2yecs5kSyCUkCZMbQbVxx-4gOt9VG8q1A3A5eeBtaOYb1tajxxJ0AL_JWvd3XfXPQxjuFXuxm8eMImCRosX0sZ0dMHxXDh1HB2hmyxxWyMzXdALaySJe9FlKoNIBa1_ad8YZ2HZ1CCDH86wXDk8m7PpGQs"/>
+</div>
+<span class="font-medium text-gray-900 dark:text-gray-200">Alex M.</span>
+</div>
+<span>•</span>
+<time datetime="2023-10-24">Oct 24, 2023</time>
+<span>•</span>
+<span>5 min read</span>
+</div>
+<!-- Inline Table of Contents (Mobile Friendly) -->
+<details class="group bg-gray-50 dark:bg-gray-800/50 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800">
+<summary class="flex items-center justify-between p-4 cursor-pointer list-none select-none">
+<span class="text-sm font-semibold text-gray-700 dark:text-gray-200">On this page</span>
+<span class="material-symbols-outlined transform group-open:rotate-180 transition-transform text-gray-500" style="font-size: 20px;">keyboard_arrow_down</span>
+</summary>
+<div class="px-4 pb-4 pt-0">
+<nav class="flex flex-col gap-2 text-sm">
+<a class="text-primary hover:underline pl-2 border-l-2 border-primary" href="#dynamic-island">The Dynamic Island</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary pl-2 border-l-2 border-transparent hover:border-gray-300" href="#haptics">Haptics &amp; Feedback</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary pl-2 border-l-2 border-transparent hover:border-gray-300" href="#typography">Typography Scale</a>
+</nav>
+</div>
+</details>
+<!-- Article Body -->
+<article class="prose prose-lg dark:prose-invert max-w-none text-gray-800 dark:text-gray-300 leading-relaxed">
+<p class="mb-6">
+                When approaching mobile design, we often forget that the physical device framing our pixels is just as important as the pixels themselves. The iPhone 15 brings subtle but significant changes to the bezel radius and the active area of the display.
+            </p>
+<div class="my-8 rounded-2xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
+<img alt="Abstract closeup of smartphone screen edges showing curves" class="w-full h-auto object-cover" data-alt="Close up of a phone edge with abstract colorful wallpaper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLdT35TXQhf9CTg1cWf48hiBBG10si-yTKf51w11hIscXarbR9ACfQdmH3u-BfC-9F9nwNID4m-r8oIAMaAjqMQqFC9XCBdVy2KonLQEcMXT4BYtPsvF_ubZUAuc6ri63INuKv1ywC1v-cWPAZAR9HHv0gkZH0r297qDJRduW14OS5pCYSnSd3_EC_erLThOG41Z_hdVXuzspDPvzAbFFhZhpTP5LGEBKvwwsAIAJ6Su0L7Da0L4-zFx499Fz2Fi6dYrNCri8DqN8"/>
+<div class="bg-gray-50 dark:bg-black/20 p-3 text-xs text-center text-gray-500 dark:text-gray-400">
+                    Figure 1: Corner radius analysis of the new display panel.
+                </div>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4 tracking-tight" id="dynamic-island">The Dynamic Island</h2>
+<p class="mb-6">
+                The Dynamic Island isn't just a notification center; it's a persistent state manager. When designing for it, consider the <span class="text-primary font-medium">Compact</span>, <span class="text-primary font-medium">Minimal</span>, and <span class="text-primary font-medium">Expanded</span> presentations.
+            </p>
+<!-- Code Block -->
+<div class="rounded-xl overflow-hidden bg-[#1e1e1e] border border-gray-800 my-8 shadow-lg">
+<div class="flex items-center justify-between px-4 py-2 bg-[#252526] border-b border-gray-800">
+<span class="text-xs font-mono text-gray-400">ActivityWidget.swift</span>
+<div class="flex gap-1.5">
+<div class="w-2.5 h-2.5 rounded-full bg-red-500/80"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-green-500/80"></div>
+</div>
+</div>
+<div class="p-4 overflow-x-auto no-scrollbar">
+<pre class="text-sm font-mono leading-6 text-gray-300"><code><span class="text-purple-400">struct</span> <span class="text-yellow-300">DynamicIslandView</span>: <span class="text-purple-400">View</span> {
+    <span class="text-purple-400">var</span> body: <span class="text-purple-400">some View</span> {
+        <span class="text-blue-400">DynamicIsland</span> {
+            <span class="text-green-400">// Expanded UI</span>
+            <span class="text-blue-400">ExpandedRegion</span>(.leading) {
+                <span class="text-blue-400">Label</span>(<span class="text-orange-300">"Flight"</span>, systemImage: <span class="text-orange-300">"airplane"</span>)
+            }
+        } compactLeading: {
+            <span class="text-blue-400">Text</span>(<span class="text-orange-300">"SFO"</span>)
+        } compactTrailing: {
+            <span class="text-blue-400">Text</span>(<span class="text-orange-300">"LHR"</span>)
+        }
+    }
+}</code></pre>
+</div>
+</div>
+<p class="mb-6">
+                Integrating Live Activities requires a deep understanding of the user's context. Are they waiting for a ride? Tracking a flight? The UI must be glanceable.
+            </p>
+<blockquote class="pl-5 border-l-4 border-primary/60 italic text-xl text-gray-600 dark:text-gray-400 my-10">
+                "Good design is obvious. Great design is transparent."
+            </blockquote>
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4 tracking-tight" id="typography">Typography Scale</h2>
+<p class="mb-6">
+                With the new high-density displays, we can afford to use lighter font weights while maintaining legibility. However, contrast ratios in Dark Mode remain a critical accessibility checkpoint.
+            </p>
+</article>
+<!-- Divider -->
+<hr class="border-gray-200 dark:border-gray-800 my-6"/>
+<!-- Author Bio Mini -->
+<div class="flex items-start gap-4 p-5 rounded-2xl bg-gray-50 dark:bg-gray-800/50">
+<div class="w-12 h-12 shrink-0 rounded-full bg-gray-200 dark:bg-gray-700 overflow-hidden">
+<img alt="Author profile" class="w-full h-full object-cover" data-alt="Author profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM48FBHjcenCDM4S4B_xGHkee8DcV3cK92HuezkbctLjufHWBIUJ1hW5-8znRsbJGlmtx_Gzi20P-tJ7gEJaqLDiNLKoIcA1Urm_AL3UqjTDEf5nyC9Pr_1AM-xrjZJZ9wh8EQlFW17jdpC3SC_nRBkKSgUP45TrcqgJSNDkuuo5L9_tLjsi_TXJz1l_4DFIKI47kT1yM4cS-dvY1-b8rcRZsU4WXupC5HUoaw13KYdoR_Mx1SIgr7GP1IkVpVwtMC1F-oe5tWIRU"/>
+</div>
+<div>
+<h3 class="text-base font-bold text-gray-900 dark:text-white">Written by Alex M.</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 mt-1">Product Designer &amp; Developer. Writing about interfaces, swift, and coffee.</p>
+<button class="mt-3 text-sm font-medium text-primary hover:text-blue-400 transition-colors">
+                    Follow on Twitter
+                </button>
+</div>
+</div>
+</main>
+<!-- Navigation Footer -->
+<footer class="w-full max-w-[700px] mx-auto px-5 pb-12 pt-4">
+<h3 class="text-xs font-bold uppercase tracking-wider text-gray-400 dark:text-gray-500 mb-4">Read Next</h3>
+<div class="flex flex-col gap-4">
+<!-- Previous Article Card -->
+<a class="group block relative p-5 rounded-2xl bg-white dark:bg-[#1a202e] border border-gray-100 dark:border-gray-800 hover:border-primary/50 dark:hover:border-primary/50 transition-all shadow-sm" href="#">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-medium text-gray-400">Previous</span>
+<span class="material-symbols-outlined text-gray-400 group-hover:text-primary transition-colors text-sm">arrow_back</span>
+</div>
+<h4 class="text-lg font-bold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Getting started with SwiftUI Animations</h4>
+<p class="text-sm text-gray-500 mt-1 line-clamp-1">A comprehensive guide to timing curves and spring animations.</p>
+</a>
+<!-- Next Article Card -->
+<a class="group block relative p-5 rounded-2xl bg-white dark:bg-[#1a202e] border border-gray-100 dark:border-gray-800 hover:border-primary/50 dark:hover:border-primary/50 transition-all shadow-sm" href="#">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-medium text-gray-400">Next</span>
+<span class="material-symbols-outlined text-gray-400 group-hover:text-primary transition-colors text-sm">arrow_forward</span>
+</div>
+<h4 class="text-lg font-bold text-gray-900 dark:text-white group-hover:text-primary transition-colors">The future of Haptics</h4>
+<p class="text-sm text-gray-500 mt-1 line-clamp-1">Why feedback loops are essential for immersive experiences.</p>
+</a>
+</div>
+</footer>
+</body></html>
