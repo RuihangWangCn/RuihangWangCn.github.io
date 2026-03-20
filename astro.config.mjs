@@ -3,7 +3,7 @@ import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://example.com',
+  site: 'https://ruihangwangcn.github.io',
   trailingSlash: 'always',
   integrations: [tailwind(), sitemap()]
 });
